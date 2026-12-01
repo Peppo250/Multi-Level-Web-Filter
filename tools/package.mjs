@@ -10,6 +10,11 @@ const { version } = JSON.parse(readFileSync(join(ROOT, "extension", "manifest.js
 mkdirSync(join(ROOT, "dist"), { recursive: true });
 const out = join(ROOT, "dist", `multi-level-web-filter-v${version}.zip`);
 if (existsSync(out)) rmSync(out);
-// bsdtar (Windows 10+, macOS) and GNU tar with -a both write zip archives from the extension folder's contents
-execFileSync("tar", ["-a", "-c", "-f", out, "-C", join(ROOT, "extension"), "."], { stdio: "inherit" });
+// Windows: the system bsdtar writes zip (-a). Elsewhere: Info-ZIP's `zip`. (GNU tar cannot write zip.)
+if (process.platform === "win32") {
+  const tar = join(process.env.SystemRoot || "C:\\Windows", "System32", "tar.exe");
+  execFileSync(tar, ["-a", "-c", "-f", out, "-C", join(ROOT, "extension"), "."], { stdio: "inherit" });
+} else {
+  execFileSync("zip", ["-r", "-q", out, "."], { cwd: join(ROOT, "extension"), stdio: "inherit" });
+}
 console.log(out);
