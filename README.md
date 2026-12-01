@@ -9,7 +9,7 @@ a page needs intact.
 </p>
 
 <p align="center">
-<a href="../../releases/latest">Download the latest release</a> ·
+<a href="https://github.com/Peppo250/Multi-Level-Web-Filter/releases/latest">Download the latest release</a> ·
 <a href="#evaluation">Evaluation</a> ·
 <a href="#how-it-works">How it works</a> ·
 <a href="#build-and-test">Build and test</a>
@@ -35,7 +35,7 @@ Everything runs locally in the browser: no server, no telemetry, no remote code.
 
 ## Install
 
-**From a release:** download `multi-level-web-filter-v*.zip` from [Releases](../../releases/latest) and unzip it.
+**From a release:** download `multi-level-web-filter-v*.zip` from [Releases](https://github.com/Peppo250/Multi-Level-Web-Filter/releases/latest) and unzip it.
 Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the unzipped folder.
 Works in Chrome, Edge, Brave and other Chromium browsers (version 120 or later).
 
