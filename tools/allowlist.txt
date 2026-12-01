@@ -1,0 +1,20 @@
+# Hosts removed from every compiled block list after manual false-positive review
+# (node tools/review_l1.mjs 10000 lists popular domains the lists would block).
+# One host per line. Removing a host also stops its subdomains from being blocked by the category rules.
+
+# General CDNs / platforms that host mostly non-adult content
+b-cdn.net          # BunnyCDN, serves thousands of ordinary sites
+fc2.com            # Japanese blog/web hosting portal (adult video lives on its own subdomain)
+booth.pm           # pixiv marketplace, general creators
+mangago.me         # general manga reader
+# Mainstream sites wrongly categorised as adult
+yandex.by          # Yandex search (Belarus)
+kinopoisk.ru       # Russian film database
+ekstrabladet.dk    # Danish national newspaper
+1337x.to           # torrent index, not an adult site
+
+# AdGuard DNS filter entries that sites need as third-party services (blocking them breaks features)
+tripod.com            # web hosting: user sites, embedded images
+perfdrive.com         # Radware bot manager: blocking it locks users out of protected sites
+hscollectedforms.net  # HubSpot form submission: blocking it breaks contact/sign-up forms
+wurflcloud.com        # device detection used for responsive layouts

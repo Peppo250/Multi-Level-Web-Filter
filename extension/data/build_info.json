@@ -1,0 +1,27 @@
+{
+  "built": "2026-12-01T06:55:14.191Z",
+  "l1Rules": 341,
+  "l1Domains": 383933,
+  "l2Rules": 13485,
+  "hosts": {
+    "adultAds": 422,
+    "ads": 213451,
+    "adult": 66463,
+    "malware": 2306,
+    "phishing": 16171,
+    "popup": 2529
+  },
+  "cosmetic": {
+    "generic": 13645,
+    "specificSites": 7585,
+    "exceptionSites": 524,
+    "generichide": 153
+  },
+  "convertErrors": 684,
+  "unsupported": 787,
+  "popupOnly": 2703,
+  "regexRules": 11,
+  "adultFromOracle": 4466,
+  "adguardDnsAdded": 119087,
+  "invalidSelectors": 44
+}

@@ -1,0 +1,14 @@
+! Multi-Level Web Filter supplement (ABP syntax), compiled together with EasyList/EasyPrivacy.
+! Only unambiguous ad markup that EasyList leaves to network blocking, which would otherwise
+! leave empty ad boxes behind on the page.
+##ins.adsbygoogle
+##amp-ad
+##amp-sticky-ad
+##amp-embed[type="taboola"]
+##amp-embed[type="outbrain"]
+##amp-embed[type="mgid"]
+##div[id^="google_ads_iframe_"]
+##iframe[id^="google_ads_iframe_"]
+##div[data-google-query-id]
+! Ad-server slot ids (OpenX / Revive style "ADSLOT_n"), also shipped by uBlock filters
+##[id^="ADSLOT_"]

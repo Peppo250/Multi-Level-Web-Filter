@@ -1,0 +1,79 @@
+{
+  "mode": "extension",
+  "when": "2026-12-01T06:55:16.337Z",
+  "levels": {
+    "L1 websites (navigation)": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 150,
+      "fp": 0,
+      "fn": 0,
+      "tn": 166,
+      "n": 316
+    },
+    "L1 ad/tracker hosts (requests)": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "tn": 46,
+      "n": 76
+    },
+    "L2 bad URLs on good sites (requests)": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "tn": 46,
+      "n": 126
+    },
+    "L2 webpages (content)": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 12,
+      "n": 22
+    },
+    "L3 page elements": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 17,
+      "fp": 0,
+      "fn": 0,
+      "tn": 29,
+      "n": 46
+    },
+    "Popups (script ad popup closed; normal tab and user-clicked link kept)": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 2,
+      "n": 3
+    }
+  },
+  "failures": {
+    "L1 websites (navigation)": [],
+    "L1 ad/tracker hosts (requests)": [],
+    "L2 bad URLs on good sites (requests)": [],
+    "L2 webpages (content)": [],
+    "L3 page elements": []
+  },
+  "popupHost": "palmmalice.com",
+  "settings": {
+    "trustedSiteShowsEverything": true,
+    "disabledLetsBadSiteThrough": true,
+    "userBlockListBlocks": true
+  }
+}

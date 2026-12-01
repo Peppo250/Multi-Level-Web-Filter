@@ -1,0 +1,20 @@
+{
+  "name": "multi-level-web-filter",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch-lists": "node tools/fetch_lists.mjs",
+    "build": "node tools/build.mjs",
+    "review-fp": "node tools/review_l1.mjs 10000",
+    "test": "node tests/run_all.mjs",
+    "test:unit": "node tests/unit.mjs",
+    "test:fixtures": "node tests/run_fixtures.mjs",
+    "test:testsites": "node tests/run_testsites.mjs",
+    "test:live": "node tests/run_live.mjs"
+  },
+  "devDependencies": {
+    "@eyeo/abp2dnr": "^1.3.3",
+    "playwright": "^1.65.1"
+  }
+}

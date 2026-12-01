@@ -1,0 +1,1207 @@
+{
+  "when": "2026-12-01T07:06:26.197Z",
+  "method": "baseline (no extension) vs extension; items blocked/unreachable in the baseline are excluded",
+  "sites": {
+    "turtlecute": {
+      "url": "https://adblock.turtlecute.org/",
+      "metrics": {
+        "precision": 1,
+        "recall": 0.8509,
+        "f1": 0.9194,
+        "accuracy": 0.8595,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0.1491,
+        "tp": 97,
+        "fp": 0,
+        "fn": 17,
+        "tn": 7,
+        "n": 121
+      },
+      "siteOwnSummary": "Total: 130 113 blocked 17 not blocked",
+      "byGroup": {
+        "Ads": {
+          "scored": 19,
+          "blocked": 19
+        },
+        "Analytics": {
+          "scored": 26,
+          "blocked": 25
+        },
+        "Error Trackers": {
+          "scored": 6,
+          "blocked": 6
+        },
+        "Social Trackers": {
+          "scored": 19,
+          "blocked": 13
+        },
+        "Mix": {
+          "scored": 16,
+          "blocked": 9
+        },
+        "OEMs": {
+          "scored": 24,
+          "blocked": 23
+        }
+      },
+      "cosmeticAndScriptTests": [
+        {
+          "id": "ct_static",
+          "kind": "cosmetic (element)",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "id": "ct_dynamic",
+          "kind": "cosmetic (element)",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "id": "sfa_1",
+          "kind": "first-party ad script (URL)",
+          "baselinePassed": false,
+          "extensionPassed": false
+        },
+        {
+          "id": "sfa_2",
+          "kind": "first-party ad script (URL)",
+          "baselinePassed": false,
+          "extensionPassed": false
+        }
+      ],
+      "missed": [
+        "Google Analytics: click.googleanalytics.com",
+        "TikTok: ads-api.tiktok.com",
+        "TikTok: ads-sg.tiktok.com",
+        "TikTok: business-api.tiktok.com",
+        "TikTok: ads.tiktok.com",
+        "TikTok: log.byteoversea.com",
+        "Pinterest: ads.pinterest.com",
+        "Yahoo: udcm.yahoo.com",
+        "Yahoo: partnerads.ysm.yahoo.com",
+        "Yahoo: log.fc.yahoo.com",
+        "Yahoo: gemini.yahoo.com",
+        "Yahoo: adtech.yahooinc.com",
+        "Yandex: appmetrica.yandex.ru",
+        "Yandex: metrika.yandex.ru",
+        "Xiaomi: tracking.rus.miui.com"
+      ],
+      "excludedUnreachableWithoutExtension": [
+        "o2.mouseflow.com (failed)",
+        "gtm.mouseflow.com (failed)",
+        "cdn-test.mouseflow.com (failed)",
+        "extmaps-api.yandex.net (failed)",
+        "offerwall.yandex.net (failed)",
+        "adfox.yandex.ru (failed)",
+        "bdapi-ads.realmemobile.com (failed)",
+        "adsfs.oppomobile.com (failed)",
+        "adx.ads.oppomobile.com (failed)",
+        "ck.ads.oppomobile.com (failed)",
+        "data.ads.oppomobile.com (failed)",
+        "click.oneplus.cn (failed)",
+        "metrics.data.hicloud.com (failed)",
+        "logservice1.hicloud.com (failed)",
+        "nmetrics.samsung.com (failed)",
+        "analytics-api.samsunghealthcn.com (failed)"
+      ],
+      "infrastructureBlocked": []
+    },
+    "superadblocktest": {
+      "url": "https://superadblocktest.com/",
+      "metrics": {
+        "precision": 1,
+        "recall": 0.7611,
+        "f1": 0.8643,
+        "accuracy": 0.7668,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0.2389,
+        "tp": 309,
+        "fp": 0,
+        "fn": 97,
+        "tn": 10,
+        "n": 416
+      },
+      "siteOwnScore": "78%",
+      "probes": 482,
+      "byCategory": {
+        "Ads": {
+          "scored": 141,
+          "blocked": 122,
+          "recall": 0.865
+        },
+        "Analytics": {
+          "scored": 57,
+          "blocked": 49,
+          "recall": 0.86
+        },
+        "Tracking & Fingerprinting": {
+          "scored": 28,
+          "blocked": 23,
+          "recall": 0.821
+        },
+        "Error Trackers": {
+          "scored": 14,
+          "blocked": 14,
+          "recall": 1
+        },
+        "Advanced / Risky Host Checks": {
+          "scored": 4,
+          "blocked": 4,
+          "recall": 1
+        },
+        "Social Trackers": {
+          "scored": 47,
+          "blocked": 28,
+          "recall": 0.596
+        },
+        "OEM Vendors": {
+          "scored": 42,
+          "blocked": 31,
+          "recall": 0.738
+        },
+        "Consent Management": {
+          "scored": 13,
+          "blocked": 0,
+          "recall": 0
+        },
+        "Affiliate Networks": {
+          "scored": 23,
+          "blocked": 17,
+          "recall": 0.739
+        },
+        "A/B Testing": {
+          "scored": 7,
+          "blocked": 3,
+          "recall": 0.429
+        },
+        "Email Tracking & Live Chat": {
+          "scored": 13,
+          "blocked": 6,
+          "recall": 0.462
+        },
+        "Video Ads": {
+          "scored": 17,
+          "blocked": 12,
+          "recall": 0.706
+        }
+      },
+      "missed": [
+        "Ads/Amazon Ads: advertising-api-eu.amazon.com",
+        "Ads/Bing Ads / Microsoft Ads: ads.microsoft.com",
+        "Ads/Bing Ads / Microsoft Ads: c.bing.com",
+        "Ads/Index Exchange / Casale Media: indexexchange.com",
+        "Ads/Index Exchange / Casale Media: cdn.indexexchange.com",
+        "Ads/Yahoo / Oath: udcm.yahoo.com",
+        "Ads/Yahoo / Oath: advertising.yahoo.com",
+        "Ads/Yahoo / Oath: partnerads.ysm.yahoo.com",
+        "Ads/Yahoo / Oath: log.fc.yahoo.com",
+        "Ads/Yahoo / Oath: gemini.yahoo.com",
+        "Ads/Yahoo / Oath: adtech.yahooinc.com",
+        "Ads/Yandex: metrika.yandex.ru",
+        "Ads/Yandex: appmetrica.yandex.ru",
+        "Ads/Yandex: advertising.yandex.ru",
+        "Ads/Mobile Ad Networks: inmobi.com",
+        "Ads/Mobile Ad Networks: ironsource.mobi",
+        "Ads/YouTube / Video Ads: s.youtube.com",
+        "Ads/YouTube / Video Ads: redirector.googlevideo.com",
+        "Ads/Pangle / ByteDance: pangleglobal.com",
+        "Analytics/Google Analytics: click.googleanalytics.com",
+        "Analytics/Google Tag Manager: tagmanager.google.com",
+        "Analytics/Quantcast: quantcast.com",
+        "Analytics/Modern Product Analytics: app.posthog.com",
+        "Analytics/Modern Product Analytics: eu.posthog.com",
+        "Analytics/Modern Product Analytics: us.i.posthog.com",
+        "Analytics/Modern Product Analytics: rudderstack.com",
+        "Analytics/Modern Product Analytics: snowplowanalytics.com",
+        "Tracking & Fingerprinting/Browser Fingerprinting: fingerprintjs.com",
+        "Tracking & Fingerprinting/Mobile Attribution: app.appsflyer.com",
+        "Tracking & Fingerprinting/Mobile Attribution: appsflyer.com",
+        "Tracking & Fingerprinting/Mobile Attribution: adjust.com",
+        "Tracking & Fingerprinting/Mobile Attribution: bnc.lt",
+        "Social Trackers/Facebook / Meta: connect.facebook.net",
+        "Social Trackers/Facebook / Meta: graph.facebook.com",
+        "Social Trackers/Facebook / Meta: tr.facebook.com",
+        "Social Trackers/Instagram: graph.instagram.com",
+        "Social Trackers/Instagram: i.instagram.com",
+        "Social Trackers/LinkedIn: snap.licdn.com",
+        "Social Trackers/X / Twitter: analytics.twitter.com",
+        "Social Trackers/X / Twitter: analytics.x.com",
+        "Social Trackers/X / Twitter: ads.x.com",
+        "Social Trackers/TikTok: ads-api.tiktok.com",
+        "Social Trackers/TikTok: ads-sg.tiktok.com",
+        "Social Trackers/TikTok: business-api.tiktok.com",
+        "Social Trackers/TikTok: ads.tiktok.com",
+        "Social Trackers/TikTok: log.byteoversea.com",
+        "Social Trackers/Pinterest: ads.pinterest.com",
+        "Social Trackers/Pinterest: widgets.pinterest.com",
+        "Social Trackers/Quora: pixel.quora.com",
+        "Social Trackers/Quora: qevents.quora.com",
+        "Social Trackers/VK / VKontakte: ads.vk.com",
+        "OEM Vendors/Apple: advertising.apple.com",
+        "OEM Vendors/Apple: xp.apple.com",
+        "OEM Vendors/Huawei: ads.huawei.com",
+        "OEM Vendors/Xiaomi: tracking.rus.miui.com",
+        "OEM Vendors/LG: ngfts.lge.com",
+        "OEM Vendors/Microsoft / Windows: settings-win.data.microsoft.com",
+        "OEM Vendors/Microsoft / Windows: vortex-win.data.microsoft.com",
+        "OEM Vendors/Microsoft / Windows: watson.telemetry.microsoft.com",
+        "OEM Vendors/FireTV / Amazon: device-metrics-us.amazon.com",
+        "OEM Vendors/FireTV / Amazon: device-metrics-us-2.amazon.com",
+        "OEM Vendors/FireTV / Amazon: mads-eu.amazon.com",
+        "Consent Management/CMP Vendors: cdn.cookielaw.org",
+        "Consent Management/CMP Vendors: geolocation.onetrust.com",
+        "Consent Management/CMP Vendors: privacyportal.onetrust.com",
+        "Consent Management/CMP Vendors: consent.cookiebot.com",
+        "Consent Management/CMP Vendors: consentcdn.cookiebot.com",
+        "Consent Management/CMP Vendors: cookiebot.com",
+        "Consent Management/CMP Vendors: consent.trustarc.com",
+        "Consent Management/CMP Vendors: sdk.privacy-center.org",
+        "Consent Management/CMP Vendors: cdn.privacy-mgmt.com",
+        "Consent Management/CMP Vendors: app.usercentrics.eu",
+        "Consent Management/CMP Vendors: cmp.inmobi.com",
+        "Consent Management/CMP Vendors: cmp.osano.com",
+        "Consent Management/CMP Vendors: fundingchoicesmessages.google.com",
+        "Affiliate Networks/Skimlinks: s.skimresources.com",
+        "Affiliate Networks/Skimlinks: go.skimresources.com",
+        "Affiliate Networks/Skimlinks: redirector.skimresources.com",
+        "Affiliate Networks/Viglink / Sovrn: redirect.viglink.com",
+        "Affiliate Networks/Viglink / Sovrn: cdn.viglink.com",
+        "Affiliate Networks/Viglink / Sovrn: api.viglink.com",
+        "A/B Testing/Experiment Platforms: cdn.optimizely.com",
+        "A/B Testing/Experiment Platforms: api.optimizely.com",
+        "A/B Testing/Experiment Platforms: cdn.dynamicyield.com",
+        "A/B Testing/Experiment Platforms: clientstream.launchdarkly.com",
+        "Email Tracking & Live Chat/Email Marketing: click.mailchimp.com",
+        "Email Tracking & Live Chat/Live Chat Trackers: widget.intercom.io",
+        "Email Tracking & Live Chat/Lifecycle Messaging: sdk.iad-01.braze.com",
+        "Email Tracking & Live Chat/Lifecycle Messaging: cdn.onesignal.com",
+        "Email Tracking & Live Chat/Lifecycle Messaging: api.onesignal.com",
+        "Email Tracking & Live Chat/Lifecycle Messaging: static.klaviyo.com",
+        "Email Tracking & Live Chat/Lifecycle Messaging: a.klaviyo.com",
+        "Video Ads/VAST / VPAID: dai.google.com",
+        "Video Ads/JW Player Ads: g.jwpsrv.com",
+        "Video Ads/JW Player Ads: ssl.p.jwpcdn.com",
+        "Video Ads/FreeWheel / Comcast: bea4.v.fwmrm.net",
+        "Video Ads/FreeWheel / Comcast: 2975c.v.fwmrm.net"
+      ],
+      "excludedBlockedWithoutExtension": [
+        "amazon-adsystem.com (blocked)",
+        "ir-na.amazon-adsystem.com (blocked)",
+        "rcm-na.amazon-adsystem.com (blocked)",
+        "ws-na.amazon-adsystem.com (blocked)",
+        "googletagservices.com (blocked)",
+        "pagead.l.doubleclick.net (blocked)",
+        "adservetx.media.net (blocked)",
+        "bingads.microsoft.com (blocked)",
+        "propellerclick.com (blocked)",
+        "adnxs.com (blocked)",
+        "oas.openx.net (blocked)",
+        "spotxchange.com (blocked)",
+        "search.spotxchange.com (blocked)",
+        "unityads.unity3d.com (blocked)",
+        "extmaps-api.yandex.net (blocked)",
+        "offerwall.yandex.net (blocked)",
+        "insights.adsrvr.org (blocked)",
+        "stickyadstv.com (blocked)",
+        "ads.stickyadstv.com (blocked)",
+        "omtrdc.net (blocked)",
+        "metrics.adobe.com (blocked)",
+        "clarity.ms (blocked)",
+        "events.hotjar.io (blocked)",
+        "o2.mouseflow.com (blocked)",
+        "gtm.mouseflow.com (blocked)",
+        "cdn-test.mouseflow.com (blocked)",
+        "events.segment.io (blocked)",
+        "static.cloudflareinsights.com (blocked)",
+        "tracker.snowplowanalytics.com (blocked)",
+        "bluekai.com (blocked)",
+        "tags.bluekai.com (blocked)",
+        "crwdcntrl.net (blocked)",
+        "bidswitch.net (blocked)",
+        "ingest.sentry.io (blocked)",
+        "coinimp.com (blocked)",
+        "www.coinimp.com (blocked)",
+        "webminepool.com (blocked)",
+        "minero.cc (blocked)",
+        "mineralt.io (blocked)",
+        "popmyads.com (blocked)",
+        "trafficjunky.net (blocked)",
+        "exoclick.com (blocked)",
+        "juicyads.com (blocked)",
+        "statdynamic.com (blocked)",
+        "ads.snapchat.com (blocked)",
+        "pixel.redditmedia.com (blocked)",
+        "metrics.apple.com (blocked)",
+        "bdapi-ads.realmemobile.com (blocked)",
+        "adsfs.oppomobile.com (blocked)",
+        "adx.ads.oppomobile.com (blocked)",
+        "ck.ads.oppomobile.com (blocked)",
+        "data.ads.oppomobile.com (blocked)",
+        "click.oneplus.cn (blocked)",
+        "open.oneplus.net (blocked)",
+        "metrics.data.hicloud.com (blocked)",
+        "logservice1.hicloud.com (blocked)",
+        "globalapi.ad.xiaomi.com (blocked)",
+        "nmetrics.samsung.com (blocked)",
+        "analytics-api.samsunghealthcn.com (blocked)",
+        "adlog.vivo.com (blocked)",
+        "ads-api.vivo.com (blocked)",
+        "a.lenovo.com (blocked)",
+        "us.ibs.lgappstv.com (blocked)",
+        "ad.lgappstv.com (blocked)",
+        "info.lgsmartad.com (blocked)",
+        "yumenetworks.com (blocked)",
+        "smartclip.com (blocked)",
+        "telemetry.microsoft.com (blocked)",
+        "logs.roku.com (blocked)",
+        "amoeba.web.roku.com (blocked)",
+        "ads.vizio.com (blocked)",
+        "tvinteractive.tv (blocked)",
+        "tvpixel.com (blocked)",
+        "cmp.usercentrics.eu (blocked)",
+        "sourcepoint.mgr.consensu.org (blocked)",
+        "list-manage.com (blocked)"
+      ],
+      "infrastructureBlocked": []
+    },
+    "adblock-tester": {
+      "url": "https://adblock-tester.com/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "n": 25
+      },
+      "siteOwnScore": "90/100",
+      "checks": [
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Block vi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script execution",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script execution",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script execution",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "File loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "File loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "File loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "File loading:  ✅ test passed  Block visi",
+          "check": "Block visibility",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": true,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script execution",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script loading",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        },
+        {
+          "service": "Script loading:  ✅ test passed  Script e",
+          "check": "Script execution",
+          "status": "blocked",
+          "baselinePassed": false,
+          "extensionPassed": true
+        }
+      ],
+      "missed": [],
+      "excludedPassedWithoutExtension": [
+        "Script loading:  ✅ test passed  Block vi / Block visibility",
+        "Script loading:  ✅ test passed  Block vi / Block visibility",
+        "Script loading:  ✅ test passed  Block vi / Script loading",
+        "Script loading:  ✅ test passed  Block vi / Block visibility",
+        "Script loading:  ✅ test passed  Script e / Script loading",
+        "Script loading:  ✅ test passed  Script e / Script loading",
+        "Script loading:  ✅ test passed  Script e / Script loading"
+      ],
+      "infrastructureBlocked": []
+    },
+    "canyoublockit/simple": {
+      "url": "https://canyoublockit.com/testing/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60,
+        "n": 84
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 19,
+        "fp": 0,
+        "fn": 0,
+        "tn": 57,
+        "n": 76
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3,
+        "n": 8
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "cdn.bannersnack.com:blocked",
+        "cdn.fluidplayer.com:ok",
+        "www.google.co.in:not requested",
+        "cdn.bannersnack.com:not requested",
+        "cdn.iubenda.com:ok",
+        "ep1.adtrafficquality.google:not requested",
+        ":not requested",
+        "ep2.adtrafficquality.google:not requested",
+        "www.google.com:not requested",
+        "stats.bannersnack.com:not requested",
+        "sqs.us-east-1.amazonaws.com:not requested"
+      ]
+    },
+    "canyoublockit/extreme": {
+      "url": "https://canyoublockit.com/extreme-test/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 63,
+        "n": 73
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 56,
+        "n": 66
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 7,
+        "n": 7
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "12ezo5v60.com:blocked",
+        "www.antiadblocksystems.com:blocked",
+        "cdn.fluidplayer.com:ok",
+        ":not requested",
+        "12ezo5v60.com:not requested",
+        "antiadblocksystems.com:not requested",
+        "cdn.iubenda.com:ok"
+      ]
+    },
+    "canyoublockit/web-banners": {
+      "url": "https://canyoublockit.com/advanced-adblocker-test/web-banners/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "tn": 57,
+        "n": 77
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "tn": 56,
+        "n": 70
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "n": 7
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "cdn.fluidplayer.com:ok",
+        "cdn.iubenda.com:ok",
+        "ep1.adtrafficquality.google:not requested",
+        ":not requested",
+        "ep2.adtrafficquality.google:not requested",
+        "www.google.com:not requested"
+      ]
+    },
+    "canyoublockit/native-ads": {
+      "url": "https://canyoublockit.com/advanced-adblocker-test/native-ads/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 54,
+        "n": 66
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 52,
+        "n": 62
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "n": 4
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "cdn.fluidplayer.com:ok",
+        "cdn.iubenda.com:ok",
+        "ep1.adtrafficquality.google:not requested",
+        ":not requested",
+        "ep2.adtrafficquality.google:not requested",
+        "www.google.com:not requested"
+      ]
+    },
+    "canyoublockit/pop-under-ads": {
+      "url": "https://canyoublockit.com/advanced-adblocker-test/pop-under-ads/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 54,
+        "n": 57
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 52,
+        "n": 55
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "n": 2
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "cdn.fluidplayer.com:ok",
+        "cdn.iubenda.com:ok",
+        ":not requested"
+      ]
+    },
+    "canyoublockit/push-notification-ads": {
+      "url": "https://canyoublockit.com/advanced-adblocker-test/push-notification-ads/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 55,
+        "n": 59
+      },
+      "requestLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 53,
+        "n": 57
+      },
+      "elementLevel": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "n": 2
+      },
+      "missedRequests": [],
+      "missedAdElements": [],
+      "contentElementsRemoved": [],
+      "infrastructureBlocked": [],
+      "unscoredThirdPartyHosts": [
+        "cdn.fluidplayer.com:ok",
+        "cdn.iubenda.com:ok",
+        ":not requested"
+      ]
+    },
+    "blockads.fivefilters": {
+      "url": "https://blockads.fivefilters.org/",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "n": 1
+      },
+      "detectedWithoutExtension": false,
+      "detectedWithExtension": true,
+      "pageSays": "Block Ads! Why? 'Acceptable' Ads? Ad blocking enabled! Made by FiveFilters.org • Source More from us Feed Control • Push to Kindle • Summate.it",
+      "infrastructureBlocked": []
+    },
+    "raymondhill/tiles1": {
+      "url": "https://raymondhill.net/ublock/tiles1.html",
+      "metrics": {
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "accuracy": 1,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "n": 6
+      },
+      "rows": [
+        {
+          "name": "test1: network-blocked ad iframe (ad.html?...&ad_box_)",
+          "result": "PASS"
+        },
+        {
+          "name": "test2: generic cosmetic #ADSLOT_1 hidden",
+          "result": "PASS"
+        },
+        {
+          "name": "test3: forum iframe ad requests (0 in baseline)",
+          "blocked": 0
+        },
+        {
+          "name": "test4: clean page iframe still visible",
+          "result": "PASS"
+        }
+      ],
+      "cleanPageRequests": 3
+    },
+    "raymondhill/popup": {
+      "url": "https://raymondhill.net/ublock/popup.html",
+      "metrics": {
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "accuracy": 0.8,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0.2,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "n": 5
+      },
+      "rows": [
+        {
+          "test": "direct url tab",
+          "result": "FAIL",
+          "tabsLeft": [
+            "about:blank"
+          ]
+        },
+        {
+          "test": "direct url popup",
+          "result": "PASS",
+          "tabsLeft": []
+        },
+        {
+          "test": "about:blank",
+          "result": "PASS",
+          "tabsLeft": []
+        },
+        {
+          "test": "simple redirect url popup",
+          "result": "PASS",
+          "tabsLeft": []
+        },
+        {
+          "test": "multi redirect url popup",
+          "result": "PASS",
+          "tabsLeft": []
+        }
+      ],
+      "note": "example.com placed on the user block list to stand in for the page's required custom filter"
+    },
+    "d3ward": {
+      "url": "https://d3ward.github.io/toolz/adblock.html",
+      "status": "unavailable: the project is archived and the test page no longer runs tests"
+    },
+    "security-test-pages": {
+      "metrics": {
+        "precision": 1,
+        "recall": 0,
+        "f1": 0,
+        "accuracy": 0.3333,
+        "specificity": 1,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "tn": 2,
+        "n": 6
+      },
+      "rows": [
+        {
+          "name": "Safe Browsing phishing test",
+          "url": "https://testsafebrowsing.appspot.com/s/phishing.html",
+          "bad": true,
+          "blocked": false
+        },
+        {
+          "name": "Safe Browsing malware test",
+          "url": "https://testsafebrowsing.appspot.com/s/malware.html",
+          "bad": true,
+          "blocked": false
+        },
+        {
+          "name": "Safe Browsing unwanted software test",
+          "url": "https://testsafebrowsing.appspot.com/s/unwanted.html",
+          "bad": true,
+          "blocked": false
+        },
+        {
+          "name": "AMTSO phishing test page",
+          "url": "https://www.amtso.org/check-desktop-phishing-page/",
+          "bad": true,
+          "blocked": false
+        },
+        {
+          "name": "Safe Browsing test index (benign)",
+          "url": "https://testsafebrowsing.appspot.com/",
+          "bad": false,
+          "blocked": false
+        },
+        {
+          "name": "AMTSO features check index (benign)",
+          "url": "https://www.amtso.org/security-features-check/",
+          "bad": false,
+          "blocked": false
+        }
+      ],
+      "note": "Test URLs for reputation services (Google Safe Browsing). The extension uses public malware/phishing host lists, which do not contain these synthetic test URLs; Chrome's built-in Safe Browsing covers them."
+    }
+  },
+  "combined_ad_tracker_test_sites": {
+    "precision": 1,
+    "recall": 0.8133,
+    "f1": 0.897,
+    "accuracy": 0.8838,
+    "specificity": 1,
+    "falsePositiveRate": 0,
+    "falseNegativeRate": 0.1867,
+    "tp": 501,
+    "fp": 0,
+    "fn": 115,
+    "tn": 374,
+    "n": 990
+  },
+  "table": {
+    "turtlecute": {
+      "P": 1,
+      "R": 0.8509,
+      "F1": 0.9194,
+      "Acc": 0.8595,
+      "tp": 97,
+      "fp": 0,
+      "fn": 17,
+      "tn": 7
+    },
+    "superadblocktest": {
+      "P": 1,
+      "R": 0.7611,
+      "F1": 0.8643,
+      "Acc": 0.7668,
+      "tp": 309,
+      "fp": 0,
+      "fn": 97,
+      "tn": 10
+    },
+    "adblock-tester": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "tn": 10
+    },
+    "canyoublockit/simple": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "tn": 60
+    },
+    "canyoublockit/extreme": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "tn": 63
+    },
+    "canyoublockit/web-banners": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 57
+    },
+    "canyoublockit/native-ads": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 54
+    },
+    "canyoublockit/pop-under-ads": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 54
+    },
+    "canyoublockit/push-notification-ads": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 55
+    },
+    "blockads.fivefilters": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0
+    },
+    "raymondhill/tiles1": {
+      "P": 1,
+      "R": 1,
+      "F1": 1,
+      "Acc": 1,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4
+    },
+    "raymondhill/popup": {
+      "P": 1,
+      "R": 0.8,
+      "F1": 0.8889,
+      "Acc": 0.8,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "tn": 0
+    },
+    "security-test-pages": {
+      "P": 1,
+      "R": 0,
+      "F1": 0,
+      "Acc": 0.3333,
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "tn": 2
+    }
+  }
+}

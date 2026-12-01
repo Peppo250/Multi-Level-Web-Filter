@@ -1,0 +1,88 @@
+{
+  "chosen": {
+    "C": 10,
+    "threshold": 0.67,
+    "validation": {
+      "precision": 1.0,
+      "recall": 0.9886,
+      "f1": 0.9943,
+      "tp": 346,
+      "fp": 0,
+      "fn": 4,
+      "tn": 2419,
+      "n": 2769
+    }
+  },
+  "test": {
+    "in_domain_test (literotica vs wiki/news/imdb/hard-negatives)": {
+      "precision": 0.9981,
+      "recall": 0.9645,
+      "f1": 0.981,
+      "tp": 516,
+      "fp": 1,
+      "fn": 19,
+      "tn": 3923,
+      "n": 4459
+    },
+    "out_of_domain (unseen explicit source vs held-out general fiction)": {
+      "precision": 1.0,
+      "recall": 0.9744,
+      "f1": 0.9871,
+      "tp": 343,
+      "fp": 0,
+      "fn": 9,
+      "tn": 1500,
+      "n": 1852
+    }
+  },
+  "by_source": {
+    "agnews": {
+      "n": 795,
+      "label": 0,
+      "flagged": 0
+    },
+    "fiction_heldout": {
+      "n": 1500,
+      "label": 0,
+      "flagged": 0
+    },
+    "imdb": {
+      "n": 630,
+      "label": 0,
+      "flagged": 0
+    },
+    "literotica": {
+      "n": 535,
+      "label": 1,
+      "flagged": 516
+    },
+    "literotica_plain": {
+      "n": 390,
+      "label": 0,
+      "flagged": 1
+    },
+    "ood_erotic_stories": {
+      "n": 352,
+      "label": 1,
+      "flagged": 343
+    },
+    "wikipedia_hard": {
+      "n": 1727,
+      "label": 0,
+      "flagged": 0
+    },
+    "wikipedia_random": {
+      "n": 382,
+      "label": 0,
+      "flagged": 0
+    }
+  },
+  "false_positive_examples": [
+    {
+      "source": "literotica_plain",
+      "group": "litplain",
+      "score": 0.771,
+      "text": "I was so surprised that I couldn't question her. I did as she demanded. She climbed up as the actress did and mounted my dick in the Reverse Cowgirl position. I couldn't believe my eyes. I ran my hands up and down her ba"
+    }
+  ]
+}

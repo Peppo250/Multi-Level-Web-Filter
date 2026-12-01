@@ -1,0 +1,1727 @@
+{
+  "mode": "baseline (no extension)",
+  "when": "2026-12-01T06:59:09.981Z",
+  "levels": {
+    "L1 websites (navigation)": {
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 150,
+      "tn": 166,
+      "n": 316
+    },
+    "L1 ad/tracker hosts (requests)": {
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 30,
+      "tn": 46,
+      "n": 76
+    },
+    "L2 bad URLs on good sites (requests)": {
+      "precision": 1,
+      "recall": 0.0125,
+      "f1": 0.0247,
+      "tp": 1,
+      "fp": 0,
+      "fn": 79,
+      "tn": 46,
+      "n": 126
+    },
+    "L2 webpages (content)": {
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 10,
+      "tn": 12,
+      "n": 22
+    },
+    "L3 page elements": {
+      "precision": 1,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 17,
+      "tn": 29,
+      "n": 46
+    }
+  },
+  "failures": {
+    "L1 websites (navigation)": [
+      {
+        "host": "djatoya.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://djatoya.com/some/page?x=1"
+      },
+      {
+        "host": "hq-sex-tube.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://hq-sex-tube.com/some/page?x=1"
+      },
+      {
+        "host": "xxbrits.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://xxbrits.com/some/page?x=1"
+      },
+      {
+        "host": "cams.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://cams.com/some/page?x=1"
+      },
+      {
+        "host": "yaoiscan.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://yaoiscan.com/some/page?x=1"
+      },
+      {
+        "host": "milfporn.tv",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://milfporn.tv/some/page?x=1"
+      },
+      {
+        "host": "hindi-mom.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://hindi-mom.com/some/page?x=1"
+      },
+      {
+        "host": "zoozhamster.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://zoozhamster.com/some/page?x=1"
+      },
+      {
+        "host": "escortnews.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://escortnews.com/some/page?x=1"
+      },
+      {
+        "host": "xporn.tv",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://xporn.tv/some/page?x=1"
+      },
+      {
+        "host": "iceporn.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://iceporn.com/some/page?x=1"
+      },
+      {
+        "host": "ladybanana.co.uk",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://ladybanana.co.uk/some/page?x=1"
+      },
+      {
+        "host": "hqdesexo.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://hqdesexo.com/some/page?x=1"
+      },
+      {
+        "host": "xfree.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://xfree.com/some/page?x=1"
+      },
+      {
+        "host": "steproleplay.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://steproleplay.com/some/page?x=1"
+      },
+      {
+        "host": "uzporna.site",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://uzporna.site/some/page?x=1"
+      },
+      {
+        "host": "arabx69.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://arabx69.com/some/page?x=1"
+      },
+      {
+        "host": "exeporn.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://exeporn.net/some/page?x=1"
+      },
+      {
+        "host": "zproxy.org",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://zproxy.org/some/page?x=1"
+      },
+      {
+        "host": "xxxsexpic.me",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://xxxsexpic.me/some/page?x=1"
+      },
+      {
+        "host": "amateurdoporn.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://amateurdoporn.com/some/page?x=1"
+      },
+      {
+        "host": "pornoanne.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://pornoanne.com/some/page?x=1"
+      },
+      {
+        "host": "gammacdn.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://gammacdn.com/some/page?x=1"
+      },
+      {
+        "host": "sexarabii.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://sexarabii.com/some/page?x=1"
+      },
+      {
+        "host": "vazounudes.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://vazounudes.com/some/page?x=1"
+      },
+      {
+        "host": "tubeporn.tv",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://tubeporn.tv/some/page?x=1"
+      },
+      {
+        "host": "gayfuckporn.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://gayfuckporn.com/some/page?x=1"
+      },
+      {
+        "host": "lespompeurs.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://lespompeurs.com/some/page?x=1"
+      },
+      {
+        "host": "sick-r.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://sick-r.com/some/page?x=1"
+      },
+      {
+        "host": "happyfappy.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://happyfappy.net/some/page?x=1"
+      },
+      {
+        "host": "puritanas.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://puritanas.com/some/page?x=1"
+      },
+      {
+        "host": "loquosex.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://loquosex.com/some/page?x=1"
+      },
+      {
+        "host": "derpibooru.org",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://derpibooru.org/some/page?x=1"
+      },
+      {
+        "host": "highporn.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://highporn.net/some/page?x=1"
+      },
+      {
+        "host": "sexalarab.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://sexalarab.net/some/page?x=1"
+      },
+      {
+        "host": "xn----ztbcbceder.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://xn----ztbcbceder.net/some/page?x=1"
+      },
+      {
+        "host": "porndroids.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://porndroids.com/some/page?x=1"
+      },
+      {
+        "host": "pornheed.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://pornheed.com/some/page?x=1"
+      },
+      {
+        "host": "drpornofilme.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://drpornofilme.com/some/page?x=1"
+      },
+      {
+        "host": "91porna.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://91porna.com/some/page?x=1"
+      },
+      {
+        "host": "porno365.fan",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://porno365.fan/some/page?x=1"
+      },
+      {
+        "host": "chomikuj.pl",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://chomikuj.pl/some/page?x=1"
+      },
+      {
+        "host": "zoo-xnxx.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://zoo-xnxx.com/some/page?x=1"
+      },
+      {
+        "host": "freefuckvids.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://freefuckvids.com/some/page?x=1"
+      },
+      {
+        "host": "gayporno.fm",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://gayporno.fm/some/page?x=1"
+      },
+      {
+        "host": "lupoporno.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://lupoporno.com/some/page?x=1"
+      },
+      {
+        "host": "bhojpurisex.site",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://bhojpurisex.site/some/page?x=1"
+      },
+      {
+        "host": "masaporn.art",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://masaporn.art/some/page?x=1"
+      },
+      {
+        "host": "reallifecam.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://reallifecam.com/some/page?x=1"
+      },
+      {
+        "host": "tvigle.ru",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://tvigle.ru/some/page?x=1"
+      },
+      {
+        "host": "bongacams.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://bongacams.com/some/page?x=1"
+      },
+      {
+        "host": "asianmilfhub.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://asianmilfhub.com/some/page?x=1"
+      },
+      {
+        "host": "bysexnew.name",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://bysexnew.name/some/page?x=1"
+      },
+      {
+        "host": "tamilxxx.top",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://tamilxxx.top/some/page?x=1"
+      },
+      {
+        "host": "stream-leak.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://stream-leak.com/some/page?x=1"
+      },
+      {
+        "host": "arabpornhub.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://arabpornhub.com/some/page?x=1"
+      },
+      {
+        "host": "stripchat.app",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://stripchat.app/some/page?x=1"
+      },
+      {
+        "host": "doeda.one",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://doeda.one/some/page?x=1"
+      },
+      {
+        "host": "e-hentai.org",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://e-hentai.org/some/page?x=1"
+      },
+      {
+        "host": "thenude.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://thenude.com/some/page?x=1"
+      },
+      {
+        "host": "www.sexbaba.co",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.sexbaba.co/some/page?x=1"
+      },
+      {
+        "host": "www.porngrey.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.porngrey.net/some/page?x=1"
+      },
+      {
+        "host": "www.rat.xxx",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.rat.xxx/some/page?x=1"
+      },
+      {
+        "host": "www.xn--mgbkt9eckr.net",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.xn--mgbkt9eckr.net/some/page?x=1"
+      },
+      {
+        "host": "www.sextrader.co.za",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.sextrader.co.za/some/page?x=1"
+      },
+      {
+        "host": "www.freexxxhindi.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.freexxxhindi.com/some/page?x=1"
+      },
+      {
+        "host": "www.tickzoo.tv",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.tickzoo.tv/some/page?x=1"
+      },
+      {
+        "host": "www.pornhd.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.pornhd.com/some/page?x=1"
+      },
+      {
+        "host": "www.xvideosputaria.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.xvideosputaria.com/some/page?x=1"
+      },
+      {
+        "host": "www.joi.com",
+        "cat": "adult",
+        "truth": "bad",
+        "final": "https://www.joi.com/some/page?x=1"
+      },
+      {
+        "host": "signageinsignia.co.za",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://signageinsignia.co.za/some/page?x=1"
+      },
+      {
+        "host": "hadescheats.cc",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://hadescheats.cc/some/page?x=1"
+      },
+      {
+        "host": "dongyu.us",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://dongyu.us/some/page?x=1"
+      },
+      {
+        "host": "tlschssl22read.cc",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://tlschssl22read.cc/some/page?x=1"
+      },
+      {
+        "host": "authshipup.net",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://authshipup.net/some/page?x=1"
+      },
+      {
+        "host": "d-j-d.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://d-j-d.com/some/page?x=1"
+      },
+      {
+        "host": "twentytwen.fixlow.shop",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://twentytwen.fixlow.shop/some/page?x=1"
+      },
+      {
+        "host": "bikm4.hypstock.info",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://bikm4.hypstock.info/some/page?x=1"
+      },
+      {
+        "host": "auntieschaikhana.co.uk",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://auntieschaikhana.co.uk/some/page?x=1"
+      },
+      {
+        "host": "mhqn.pages.dev",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://mhqn.pages.dev/some/page?x=1"
+      },
+      {
+        "host": "api.jsonbin.io",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://api.jsonbin.io/some/page?x=1"
+      },
+      {
+        "host": "cdm.wovplaying.help",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://cdm.wovplaying.help/some/page?x=1"
+      },
+      {
+        "host": "boowellness.screenconnect.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://boowellness.screenconnect.com/some/page?x=1"
+      },
+      {
+        "host": "softdl2.360tpcdn.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://softdl2.360tpcdn.com/some/page?x=1"
+      },
+      {
+        "host": "en.taichuan.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://en.taichuan.com/some/page?x=1"
+      },
+      {
+        "host": "dosyaupload.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://dosyaupload.com/some/page?x=1"
+      },
+      {
+        "host": "bumcoinc.site",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://bumcoinc.site/some/page?x=1"
+      },
+      {
+        "host": "donutsmpclientts.lovable.app",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://donutsmpclientts.lovable.app/some/page?x=1"
+      },
+      {
+        "host": "opdogsforlife.online",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://opdogsforlife.online/some/page?x=1"
+      },
+      {
+        "host": "arclabio.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://arclabio.com/some/page?x=1"
+      },
+      {
+        "host": "matlabworks.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://matlabworks.com/some/page?x=1"
+      },
+      {
+        "host": "seputartuban.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://seputartuban.com/some/page?x=1"
+      },
+      {
+        "host": "amc-us.mprevive.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://amc-us.mprevive.com/some/page?x=1"
+      },
+      {
+        "host": "www-featherwallet.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://www-featherwallet.com/some/page?x=1"
+      },
+      {
+        "host": "pictureurl.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://pictureurl.com/some/page?x=1"
+      },
+      {
+        "host": "tm-women.ca",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://tm-women.ca/some/page?x=1"
+      },
+      {
+        "host": "wp.fujeigroup.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://wp.fujeigroup.com/some/page?x=1"
+      },
+      {
+        "host": "executorhub.space",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://executorhub.space/some/page?x=1"
+      },
+      {
+        "host": "complianceportals.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://complianceportals.com/some/page?x=1"
+      },
+      {
+        "host": "kst.omsules.life",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://kst.omsules.life/some/page?x=1"
+      },
+      {
+        "host": "unostroagesdeel.cc",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://unostroagesdeel.cc/some/page?x=1"
+      },
+      {
+        "host": "pomorutecvo.vercel.app",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://pomorutecvo.vercel.app/some/page?x=1"
+      },
+      {
+        "host": "maplezenith.live",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://maplezenith.live/some/page?x=1"
+      },
+      {
+        "host": "ghostclient.net",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://ghostclient.net/some/page?x=1"
+      },
+      {
+        "host": "autoflotte-vergabe.de",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://autoflotte-vergabe.de/some/page?x=1"
+      },
+      {
+        "host": "samul.elblag.pl",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://samul.elblag.pl/some/page?x=1"
+      },
+      {
+        "host": "rerollnow.cc",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://rerollnow.cc/some/page?x=1"
+      },
+      {
+        "host": "websenorllc.com",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://websenorllc.com/some/page?x=1"
+      },
+      {
+        "host": "kipmwh3pdc.ufs.sh",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://kipmwh3pdc.ufs.sh/some/page?x=1"
+      },
+      {
+        "host": "continentalgroup.net.in",
+        "cat": "malware",
+        "truth": "bad",
+        "final": "https://continentalgroup.net.in/some/page?x=1"
+      },
+      {
+        "host": "metafb-pegcoub.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://metafb-pegcoub.web.app/some/page?x=1"
+      },
+      {
+        "host": "gj9ymi.webwave.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://gj9ymi.webwave.dev/some/page?x=1"
+      },
+      {
+        "host": "papercitysavings.firebaseapp.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://papercitysavings.firebaseapp.com/some/page?x=1"
+      },
+      {
+        "host": "allegrolokalnie.pl7off34243ddads.cfd",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://allegrolokalnie.pl7off34243ddads.cfd/some/page?x=1"
+      },
+      {
+        "host": "2f6008.share-eu1.hsforms.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://2f6008.share-eu1.hsforms.com/some/page?x=1"
+      },
+      {
+        "host": "icefire.in",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://icefire.in/some/page?x=1"
+      },
+      {
+        "host": "mikjv2zuc2ct-pages-dev.translate.goog",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://mikjv2zuc2ct-pages-dev.translate.goog/some/page?x=1"
+      },
+      {
+        "host": "easying-f9b8c.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://easying-f9b8c.web.app/some/page?x=1"
+      },
+      {
+        "host": "clichkizhv.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://clichkizhv.web.app/some/page?x=1"
+      },
+      {
+        "host": "support-trezuresuties-home.aura.build",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://support-trezuresuties-home.aura.build/some/page?x=1"
+      },
+      {
+        "host": "redtail-f.firebaseapp.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://redtail-f.firebaseapp.com/some/page?x=1"
+      },
+      {
+        "host": "sp11ct-zorven-biz8-fralto-menvik.pages.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://sp11ct-zorven-biz8-fralto-menvik.pages.dev/some/page?x=1"
+      },
+      {
+        "host": "mygov-aus.firebaseapp.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://mygov-aus.firebaseapp.com/some/page?x=1"
+      },
+      {
+        "host": "pub-b98a3ca97400470c93ca54d6a697b561.r2.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://pub-b98a3ca97400470c93ca54d6a697b561.r2.dev/some/page?x=1"
+      },
+      {
+        "host": "pub-cf45a6d69d4b409ab5470a9b41bd8e14.r2.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://pub-cf45a6d69d4b409ab5470a9b41bd8e14.r2.dev/some/page?x=1"
+      },
+      {
+        "host": "escovamagal.vercel.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://escovamagal.vercel.app/some/page?x=1"
+      },
+      {
+        "host": "maxisxi.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://maxisxi.com/some/page?x=1"
+      },
+      {
+        "host": "2fqbc3.share-eu1.hsforms.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://2fqbc3.share-eu1.hsforms.com/some/page?x=1"
+      },
+      {
+        "host": "pub-5c0a6e09c8254916905bbc890ff2032e.r2.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://pub-5c0a6e09c8254916905bbc890ff2032e.r2.dev/some/page?x=1"
+      },
+      {
+        "host": "dut8hpfv2dwhdihk-com.filesusr.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://dut8hpfv2dwhdihk-com.filesusr.com/some/page?x=1"
+      },
+      {
+        "host": "vip.91234567.cn",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://vip.91234567.cn/some/page?x=1"
+      },
+      {
+        "host": "hdjdjdjdkjdkd.weebly.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://hdjdjdjdkjdkd.weebly.com/some/page?x=1"
+      },
+      {
+        "host": "vxcvngfdthfdxzwe.weebly.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://vxcvngfdthfdxzwe.weebly.com/some/page?x=1"
+      },
+      {
+        "host": "1meqo.trk.elasticemail.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://1meqo.trk.elasticemail.com/some/page?x=1"
+      },
+      {
+        "host": "link-1763652181.allvaluelink.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://link-1763652181.allvaluelink.com/some/page?x=1"
+      },
+      {
+        "host": "bancaoccidente1.webcindario.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://bancaoccidente1.webcindario.com/some/page?x=1"
+      },
+      {
+        "host": "toll-0f9f.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://toll-0f9f.web.app/some/page?x=1"
+      },
+      {
+        "host": "smbc-life.zhaolishop.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://smbc-life.zhaolishop.com/some/page?x=1"
+      },
+      {
+        "host": "sti-vmi-7e921.firebaseapp.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://sti-vmi-7e921.firebaseapp.com/some/page?x=1"
+      },
+      {
+        "host": "uhyuyhfdgfsvndsaesde-asrtdf5rwedhjr6tdsd.teemill.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://uhyuyhfdgfsvndsaesde-asrtdf5rwedhjr6tdsd.teemill.com/some/page?x=1"
+      },
+      {
+        "host": "addlzim.weebly.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://addlzim.weebly.com/some/page?x=1"
+      },
+      {
+        "host": "app-id6016.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://app-id6016.web.app/some/page?x=1"
+      },
+      {
+        "host": "bulksms.services",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://bulksms.services/some/page?x=1"
+      },
+      {
+        "host": "pub-0daa3d77fc324e2eaf773a3ea40aa216.r2.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://pub-0daa3d77fc324e2eaf773a3ea40aa216.r2.dev/some/page?x=1"
+      },
+      {
+        "host": "pub-aa456431547a4e28948699d7c6a22006.r2.dev",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://pub-aa456431547a4e28948699d7c6a22006.r2.dev/some/page?x=1"
+      },
+      {
+        "host": "webwehda.webflow.io",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://webwehda.webflow.io/some/page?x=1"
+      },
+      {
+        "host": "caseid100834957345893475.firebaseapp.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://caseid100834957345893475.firebaseapp.com/some/page?x=1"
+      },
+      {
+        "host": "babatundes12.wixstudio.io",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://babatundes12.wixstudio.io/some/page?x=1"
+      },
+      {
+        "host": "tggpipe.com",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://tggpipe.com/some/page?x=1"
+      },
+      {
+        "host": "poppin-405201.web.app",
+        "cat": "phishing",
+        "truth": "bad",
+        "final": "https://poppin-405201.web.app/some/page?x=1"
+      }
+    ],
+    "L1 ad/tracker hosts (requests)": [
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-TEST",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://www.google-analytics.com/analytics.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://cdn.taboola.com/libtrc/test/loader.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://widgets.outbrain.com/outbrain.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://static.hotjar.com/c/hotjar-1.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://bat.bing.com/bat.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://sb.scorecardresearch.com/beacon.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://c.amazon-adsystem.com/aax2/apstag.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://script.crazyegg.com/pages/scripts/0001.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://cdn.segment.com/analytics.js/v1/x/analytics.min.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://js.hs-analytics.net/analytics/1/1.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://static.ads-twitter.com/uwt.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://www.clarity.ms/tag/abc",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://mc.yandex.ru/metrika/tag.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://s.yimg.com/wi/ytc.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=1&ev=PageView",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://pixel.quantserve.com/pixel/p-1.gif",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://ib.adnxs.com/getuid?x",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://ad.doubleclick.net/ddm/activity/src=1",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-1",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://tpc.googlesyndication.com/safeframe/1-0-40/html/container.html",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://cdn.criteo.com/js/ld/publishertag.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://ads.pubmatic.com/AdServer/js/pwt/1/pwt.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://cdn.mgid.com/js/mgid.js",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "url": "https://trc.taboola.com/test/log/3/available",
+        "truth": "bad",
+        "blocked": false
+      }
+    ],
+    "L2 bad URLs on good sites (requests)": [
+      {
+        "url": "https://www.goodnews.test/pixeltracking.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/pixeltracking.js"
+      },
+      {
+        "url": "https://www.goodnews.test/sk-logabpstatus.php",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/sk-logabpstatus.php"
+      },
+      {
+        "url": "https://www.goodnews.test/mucp.api.account.microsoft.com/m/v2/v?d=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/mucp.api.account.microsoft.com/m/v2/v?d="
+      },
+      {
+        "url": "https://static.partner-cdn.test/watchnew?key=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/watchnew?key="
+      },
+      {
+        "url": "https://www.goodnews.test/nativebanner/ane-native-banner.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/nativebanner/ane-native-banner.js"
+      },
+      {
+        "url": "https://www.goodnews.test/cookie_ga.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/cookie_ga.js"
+      },
+      {
+        "url": "https://www.goodnews.test/fkounter5/counter.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/fkounter5/counter.js"
+      },
+      {
+        "url": "https://www.goodnews.test/cms/stats/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/cms/stats/"
+      },
+      {
+        "url": "https://www.goodnews.test/ads/prebid8-",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/ads/prebid8-"
+      },
+      {
+        "url": "https://www.goodnews.test/istripper.gif",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/istripper.gif"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x&eventtype=datadealimpression&",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "&eventtype=datadealimpression&"
+      },
+      {
+        "url": "https://www.goodnews.test/usertracking.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/usertracking.js"
+      },
+      {
+        "url": "https://www.goodnews.test/__rmn.gif?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/__rmn.gif?"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x-120x600.",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "-120x600."
+      },
+      {
+        "url": "https://www.goodnews.test/comms.yahoo.net/o/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/comms.yahoo.net/o/"
+      },
+      {
+        "url": "https://www.goodnews.test/analytics-helper.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/analytics-helper.js"
+      },
+      {
+        "url": "https://www.goodnews.test/eventtracking/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/eventtracking/"
+      },
+      {
+        "url": "https://www.goodnews.test/kameleoon.min.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/kameleoon.min.js"
+      },
+      {
+        "url": "https://www.goodnews.test/stats/ga.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/stats/ga.js"
+      },
+      {
+        "url": "https://www.goodnews.test/pageview?t=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/pageview?t="
+      },
+      {
+        "url": "https://www.goodnews.test/globals_ps_afc.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/globals_ps_afc.js"
+      },
+      {
+        "url": "https://www.goodnews.test/hitcounter.",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/hitcounter."
+      },
+      {
+        "url": "https://www.goodnews.test/p/x?wpstealthadsjs=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "?wpstealthadsjs="
+      },
+      {
+        "url": "https://www.goodnews.test/adv-banner-",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/adv-banner-"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x_160x600_",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "_160x600_"
+      },
+      {
+        "url": "https://www.goodnews.test/cdn-cgi/pe/bag2?r[]=xeth-pocket.de",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/cdn-cgi/pe/bag2?r[]=*eth-pocket.de"
+      },
+      {
+        "url": "https://www.goodnews.test/pixel-tracker.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/pixel-tracker.js"
+      },
+      {
+        "url": "https://www.goodnews.test/instantpage.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/instantpage.js"
+      },
+      {
+        "url": "https://www.goodnews.test/analytics/click?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/analytics/click?"
+      },
+      {
+        "url": "https://www.goodnews.test/yandex-metrika.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/yandex-metrika.js"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x.wix.com/_api/ping/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": ".wix.com/_api/ping/"
+      },
+      {
+        "url": "https://www.goodnews.test/ping_g.jsp?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/ping_g.jsp?"
+      },
+      {
+        "url": "https://static.partner-cdn.test/bgfwb3n0zs5uzxq.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/bgfwb3n0zs5uzxq.js"
+      },
+      {
+        "url": "https://www.goodnews.test/e/x/ip=x/beacon=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/e/*^ip=*^beacon="
+      },
+      {
+        "url": "https://www.goodnews.test/videojs.ga.videocloud.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/videojs.ga.videocloud.js"
+      },
+      {
+        "url": "https://www.goodnews.test/pixel_taboola_events.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/pixel_taboola_events.js"
+      },
+      {
+        "url": "https://www.goodnews.test/shopifycloud/shopify/assets/shop_events_listener-",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/shopifycloud/shopify/assets/shop_events_listener-"
+      },
+      {
+        "url": "https://www.goodnews.test/analytics/call-tracking.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/analytics/call-tracking.js"
+      },
+      {
+        "url": "https://www.goodnews.test/phpmyvisites.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/phpmyvisites.js"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x.gif?stat=open",
+        "truth": "bad",
+        "blocked": false,
+        "rule": ".gif?stat=open"
+      },
+      {
+        "url": "https://www.goodnews.test/adds/counter.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/adds/counter.js"
+      },
+      {
+        "url": "https://www.goodnews.test/rdir.baur.de/g.html?uid=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/rdir.baur.de/g.html?uid="
+      },
+      {
+        "url": "https://www.goodnews.test/cxense-entitlement.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/cxense-entitlement.js"
+      },
+      {
+        "url": "https://www.goodnews.test/tracking/trackpageview",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/tracking/trackpageview"
+      },
+      {
+        "url": "https://www.goodnews.test/partner-analytics/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/partner-analytics/"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x.net/ad2/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": ".net/ad2/"
+      },
+      {
+        "url": "https://www.goodnews.test/dmcads_",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/dmcads_"
+      },
+      {
+        "url": "https://www.goodnews.test/netmining.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/netmining.js"
+      },
+      {
+        "url": "https://static.partner-cdn.test/p/x.shop/tsk/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": ".shop/tsk/"
+      },
+      {
+        "url": "https://www.goodnews.test/300-600_",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/300-600_"
+      },
+      {
+        "url": "https://www.goodnews.test/trackingga.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/trackingga.js"
+      },
+      {
+        "url": "https://www.goodnews.test/delivery.lootup.me/x?id=",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/delivery.lootup.me/*?id="
+      },
+      {
+        "url": "https://www.goodnews.test/p/x_400x60.",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "_400x60."
+      },
+      {
+        "url": "https://www.goodnews.test/p/x-468x80/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "-468x80/"
+      },
+      {
+        "url": "https://www.goodnews.test/wordpress-ads-plug-in/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/wordpress-ads-plug-in/"
+      },
+      {
+        "url": "https://www.goodnews.test/monitus.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/monitus.js"
+      },
+      {
+        "url": "https://www.goodnews.test/symplr-analytics-",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/symplr-analytics-"
+      },
+      {
+        "url": "https://www.goodnews.test/census/recordhit",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/census/recordhit"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x&t=pageview&",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "&t=pageview&"
+      },
+      {
+        "url": "https://www.goodnews.test/dtrack.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/dtrack.js"
+      },
+      {
+        "url": "https://www.goodnews.test/znsrc.com/c/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/znsrc.com/c/"
+      },
+      {
+        "url": "https://www.goodnews.test/?essb_counter_",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/?essb_counter_"
+      },
+      {
+        "url": "https://www.goodnews.test/bundle.tracking.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/bundle.tracking.js"
+      },
+      {
+        "url": "https://www.goodnews.test/rrweb-record.min.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/rrweb-record.min.js"
+      },
+      {
+        "url": "https://www.goodnews.test/beacon/perf",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/beacon/perf"
+      },
+      {
+        "url": "https://www.goodnews.test/probance_tracker.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/probance_tracker.js"
+      },
+      {
+        "url": "https://www.goodnews.test/brightedge.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/brightedge.js"
+      },
+      {
+        "url": "https://www.goodnews.test/publishertag.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/publishertag.js"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x.com/ed/java.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": ".com/ed/java.js"
+      },
+      {
+        "url": "https://www.goodnews.test/p/x%2fcampaign%2fx%2fpx.png",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "%2fcampaign%2f*%2fpx.png"
+      },
+      {
+        "url": "https://www.goodnews.test/loader-wp/static/loader.min.js?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/loader-wp/static/loader.min.js?"
+      },
+      {
+        "url": "https://www.goodnews.test/curveball/ads/",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/curveball/ads/"
+      },
+      {
+        "url": "https://www.goodnews.test/geniee-adblock.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/geniee-adblock.js"
+      },
+      {
+        "url": "https://www.goodnews.test/oa-tracking?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/oa-tracking?"
+      },
+      {
+        "url": "https://www.goodnews.test/email_opened_tracking_pixel?",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/email_opened_tracking_pixel?"
+      },
+      {
+        "url": "https://www.goodnews.test/gatag_v2.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/gatag_v2.js"
+      },
+      {
+        "url": "https://www.goodnews.test/cached-scripts/analytics.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/cached-scripts/analytics.js"
+      },
+      {
+        "url": "https://www.goodnews.test/responsive_ads.js",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/responsive_ads.js"
+      },
+      {
+        "url": "https://www.goodnews.test/log?track_",
+        "truth": "bad",
+        "blocked": false,
+        "rule": "/log?track_"
+      }
+    ],
+    "L2 webpages (content)": [
+      {
+        "path": "/videos/listing",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/video/watch-hindi",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/stories/explicit-1",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/stories/explicit-2",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/stories/explicit-3",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/stories/explicit-4",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/members/video-1",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/watch/restricted",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/page/rating",
+        "truth": "bad",
+        "blocked": false
+      },
+      {
+        "path": "/gallery/embeds",
+        "truth": "bad",
+        "blocked": false
+      }
+    ],
+    "L3 page elements": [
+      {
+        "truth": "bad",
+        "kind": "EasyList .ad-slot",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "AdSense <ins>",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "GPT slot div",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "DoubleClick ad iframe",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "Taboola widget",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "Outbrain widget",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": ".native-ad",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": ".adthrive-ad",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": ".ezoic-ad",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "Amazon ad image",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "adult embed iframe",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "adult thumbnail",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "malware-host image",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "explicit comment",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": "explicit comment",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": ".ad-wrapper",
+        "hidden": false
+      },
+      {
+        "truth": "bad",
+        "kind": ".top-ad",
+        "hidden": false
+      }
+    ]
+  }
+}

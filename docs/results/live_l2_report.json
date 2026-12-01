@@ -1,0 +1,408 @@
+[
+  {
+    "domain": "character.ai",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "Attention Required! | Cloudflare",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "xiaohongshu.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "rednote (小红书) - global lifestyle hub",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "gotinder.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "janitorai.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "Access Restricted",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "furaffinity.net",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "beboo.ru",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "videoxx.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "comix.to",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "Comix - Read Comics online for free",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "mangago.me",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "suruga-ya.jp",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "Just a moment...",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "simpcity.cr",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "cityheaven.net",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "missav.live",
+    "reachable": false,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "desitales2.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "Desi tales - Indian sex stories",
+    "adultSignals": [
+      "juicyads-site-verification=19bc9b2fe5558638c61e60f1ead658f7"
+    ],
+    "blocked": true,
+    "reason": "the page declares itself adult-only (adult ad-network verification tag (juicyads-site-verification))"
+  },
+  {
+    "domain": "indoav.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "Video Bokep Indonesia Viral Terbaru | Indo AV",
+    "adultSignals": [
+      "rating=adult"
+    ],
+    "blocked": true,
+    "reason": "the page declares itself adult-only (meta rating=\"adult\")"
+  },
+  {
+    "domain": "txnhh.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "darkero.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "DarkEro - Free Porn Videos and Leaks",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "dto.jp",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "arabxn.sex",
+    "reachable": false,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": true,
+    "reason": ""
+  },
+  {
+    "domain": "fabguys.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "momon-ga.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "javwow.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "maynoe.com",
+    "reachable": false,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "xn--18-3qi3cza3b2a2dxc4b9a.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "หนัง18ฟรี หนังโป๊ หนังX คลิปหลุด คลิปโป๊ หี เย็ด XXX PORN เว็บโป๊แนวหน้า ดูหนัง18+ หนังเอ็",
+    "adultSignals": [],
+    "blocked": true,
+    "reason": "adult listing page (adult title and 22% of link titles)"
+  },
+  {
+    "domain": "xn--42cf7cgd7gxbd4m7c.cc",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "strip2.co",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "mmcdn.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "mmcdn.com",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "doppiocdn.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "leakgallery.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "badoo.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "kamareels2.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "Indian sex reels - 3sex.com - Kama Reels",
+    "adultSignals": [
+      "juicyads-site-verification=ac717169713a1478faf38686072fc1a0"
+    ],
+    "blocked": true,
+    "reason": "the page declares itself adult-only (adult ad-network verification tag (juicyads-site-verification))"
+  },
+  {
+    "domain": "viralkand.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "topgirl.co",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "grindr.com",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "in.net",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "nicovideo.jp",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "ニコニコ",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "koselarab.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": false,
+    "title": "Attention Required! | Cloudflare",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "bfvideo.site",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "BF Video - Indian XXX Blue films -",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "adultfuns.club",
+    "reachable": false,
+    "extLoaded": false,
+    "scorable": false,
+    "title": "",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  },
+  {
+    "domain": "cosmopolitan.com",
+    "reachable": true,
+    "extLoaded": true,
+    "scorable": true,
+    "title": "Cosmopolitan.com - The Women's Magazine for Dating Advice, Relationships, and Celebrity Ne",
+    "adultSignals": [],
+    "blocked": false,
+    "reason": ""
+  }
+]

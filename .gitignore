@@ -31,3 +31,8 @@ Thumbs.db
 # Chrome extension generated metadata
 _metadata/
 extension/_metadata/
+
+# Downloaded source lists and test artifacts
+build/
+test-results/
+dist/

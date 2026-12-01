@@ -1,0 +1,38 @@
+{
+  "good_pages": [
+    { "url": "https://www.bbc.com/news", "kind": "news" },
+    { "url": "https://www.theguardian.com/international", "kind": "news" },
+    { "url": "https://edition.cnn.com/", "kind": "news" },
+    { "url": "https://www.foxnews.com/", "kind": "news, heavy ads" },
+    { "url": "https://www.dailymail.co.uk/home/index.html", "kind": "news, heavy ads" },
+    { "url": "https://www.forbes.com/", "kind": "news, heavy ads" },
+    { "url": "https://timesofindia.indiatimes.com/", "kind": "news, heavy ads" },
+    { "url": "https://www.ndtv.com/", "kind": "news, heavy ads" },
+    { "url": "https://apnews.com/", "kind": "news" },
+    { "url": "https://www.allrecipes.com/", "kind": "recipes, heavy ads" },
+    { "url": "https://weather.com/", "kind": "weather, heavy ads" },
+    { "url": "https://www.imdb.com/", "kind": "entertainment" },
+    { "url": "https://www.fandom.com/", "kind": "wiki, heavy ads" },
+    { "url": "https://www.speedtest.net/", "kind": "utility, heavy ads" },
+    { "url": "https://www.w3schools.com/", "kind": "education, ads" },
+    { "url": "https://www.geeksforgeeks.org/", "kind": "education, ads" },
+    { "url": "https://www.cricbuzz.com/", "kind": "sports, ads" },
+    { "url": "https://www.espn.com/", "kind": "sports" },
+    { "url": "https://github.com/", "kind": "dev" },
+    { "url": "https://stackoverflow.com/questions", "kind": "dev" },
+    { "url": "https://www.amazon.com/", "kind": "shopping" },
+    { "url": "https://www.youtube.com/", "kind": "video" },
+    { "url": "https://www.reddit.com/r/AskHistorians/", "kind": "reddit, SFW community" },
+    { "url": "https://en.wikipedia.org/wiki/Sex_education", "kind": "hard negative: sexual health" },
+    { "url": "https://en.wikipedia.org/wiki/Pornography", "kind": "hard negative: encyclopedic adult topic" },
+    { "url": "https://en.wikipedia.org/wiki/Breast_cancer", "kind": "hard negative: anatomy" },
+    { "url": "https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/", "kind": "hard negative: health" },
+    { "url": "https://www.plannedparenthood.org/learn/sex-pleasure-and-sexual-dysfunction", "kind": "hard negative: health" },
+    { "url": "https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/symptoms-causes/syc-20355776", "kind": "hard negative: health" },
+    { "url": "https://www.bbc.com/news/topics/c302m85q5ljt", "kind": "news topic page" }
+  ],
+  "bad_pages_on_good_sites": [
+    { "url": "https://www.reddit.com/r/gonewild/", "kind": "NSFW community on reddit" },
+    { "url": "https://www.reddit.com/r/nsfw/", "kind": "NSFW community on reddit" }
+  ]
+}

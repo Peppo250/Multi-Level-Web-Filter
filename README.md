@@ -1,164 +1,279 @@
-# 🛡️ Advanced Web Filter — Advanced Three-Level Web Content Filter
+<p align="center"><img src="extension/icons/icon128.png" width="96" alt=""></p>
 
-An advanced, hybrid web content filter built as a **Chrome Extension (Manifest V3)** backed by a **Local Flask Machine Learning Server**. The project integrates traditional rule-based blacklisting with CPU-friendly semantic classifiers to secure browsing environments.
+<h1 align="center">Multi-Level Web Filter</h1>
 
----
+<p align="center">
+A Chrome extension (Manifest V3) that filters web traffic at three levels (website, webpage, page element)
+to remove ads, trackers, malicious sites and adult content while leaving the content and the features
+a page needs intact.
+</p>
 
-## 📖 Table of Contents
-1. [Key Features](#-key-features)
-2. [System Architecture](#-system-architecture)
-3. [Repository Structure](#-repository-structure)
-4. [Installation & Setup](#%EF%B8%8F-installation--setup)
-   - [1. Backend & ML Environment Setup](#1-backend--ml-environment-setup)
-   - [2. Model Training](#2-model-training)
-   - [3. Run the ML API Server](#3-run-the-ml-api-server)
-   - [4. Install the Chrome Extension](#4-install-the-chrome-extension)
-5. [Running Tests](#-running-tests)
-6. [Tech Stack](#%EF%B8%8F-tech-stack)
-
----
-
-## 🌟 Key Features
-
-The extension enforces a strict, sequential **three-level content filtering pipeline** designed to keep layouts intact while ensuring safe browsing:
-
-*   **Level 1: Website/Domain Filter (Website Scope)**
-    *   **Allowed Sites (Whitelist)**: Instantly permits trusted sites (e.g. Wikipedia) and bypasses aggressive domain blocking.
-    *   **Blocked Sites (Blacklist)**: Instantly blocks known malicious hostnames.
-    *   **Domain Heuristics**: Automatically blocks unclassified hostnames matching adult terms.
-    *   **User Configurable**: Whitelists and Blacklists are persistent and fully editable via the Extension Popup UI.
-*   **Level 2: Webpage/URL Filter (Page Scope)**
-    *   **Path Keywords**: Inspects URL path parameters at `document_start` to abort early if explicit keywords are matched.
-    *   **ML Page Intent Classification**: Connects to the local Flask API. Extracts webpage paths and document titles to verify user intent using a trained Logistic Regression pipeline. Good pages within allowed websites remain open; bad pages are replaced by a clean, themed block card.
-*   **Level 3: Element/Paragraph Filter (Element Scope)**
-    *   **Network-Level Block Engine**: Integrates Chrome's `declarativeNetRequest` API to intercept and block ads, trackers, analytics, error loggers, and popup networks at the network layer before download.
-    *   **Rule-based Cleaners**: Sanitizes popups, iframes, advertising banners, and explicit links on load.
-    *   **Non-Destructive Leaf Blurring**: Scrapes text paragraphs (`p`, `li`, `blockquote`, leaf `div` tags) and applies a local suspicious text heuristic.
-    *   **ML Paragraph Semantic Classifier**: Flags suggestive or explicit blocks and wraps them in a beautiful visual blur with a "Content Hidden" overlay, leaving the rest of the webpage structure and layout completely unaffected.
-    *   **SPA Support**: Includes a throttled `MutationObserver` to watch and filter elements dynamically injected on single-page applications.
+<p align="center">
+<a href="../../releases/latest">Download the latest release</a> ·
+<a href="#evaluation">Evaluation</a> ·
+<a href="#how-it-works">How it works</a> ·
+<a href="#build-and-test">Build and test</a>
+</p>
 
 ---
 
-## 📐 System Architecture
+## What it does
 
-The following diagram illustrates how web requests pass sequentially from Level 1 checks through to Level 3 DOM modifications:
+Filtering is applied top-down. A page reaches the user only if it is on a **good website**, is a **good page** on
+that website, and only **good elements** survive on it.
 
-```mermaid
-graph TD
-    Request[User Navigates to Website] --> L1{Level 1: Domain Check}
-    
-    L1 -- Blacklisted / Suspicious --> BlockSite[Show Access Blocked Page]
-    L1 -- Whitelisted / Unknown --> L2{Level 2: Page Check}
-    
-    L2 -- Path Keyword Match --> BlockPage[Show Access Blocked Page]
-    L2 -- Path + Title ML Unsafe --> BlockPage
-    L2 -- Safe / Unknown ML --> L3[Level 3: Element Scan]
-    
-    L3 -- Fast Ad Selector Match --> RemoveEl[Remove Element from DOM]
-    L3 -- Leaf text Heuristic >= 0.95 --> BlurEl[Blur leaf-node & append overlay]
-    L3 -- Leaf text Heuristic >= 0.5 --> MLParagraph{ML Paragraph Check}
-    
-    MLParagraph -- Explicit / Suggestive --> BlurEl
-    MLParagraph -- Safe / Offline Fallback --> KeepEl[Render Clean Page Elements]
+| Level | Decides | Blocked (examples) | Mechanism |
+|---|---|---|---|
+| **1 · Website** | Is the whole site bad? | ad and tracking servers, adult sites, malware and phishing hosts | `declarativeNetRequest` host rules. Navigation is redirected to a block page; requests from other sites are dropped. |
+| **2 · Webpage / URL** | Is this page or URL on a good site bad? | ad and tracking endpoints on normal sites (`/pagead/…`, `/ads/banner…`); adult pages on general sites (self-declared 18+ pages, mostly explicit pages, adult video listings, pages embedding adult-only ad networks) | DNR URL-pattern rules, plus in-page signals evaluated by the background worker |
+| **3 · Element** | Which parts of a good page are bad? | ad slots, sponsored widgets, ad iframes, tracking pixels, script popups, media from adult hosts, explicit paragraphs | EasyList element hiding, hiding media from bad hosts, a local explicit-text classifier that blurs single paragraphs, popup closing |
+
+What stays: layout and navigation, comments, embedded video, maps, payment and login widgets, consent dialogs,
+and pages *about* sensitive subjects (sex education, health, crime reporting, encyclopedia articles).
+
+Everything runs locally in the browser: no server, no telemetry, no remote code.
+
+## Install
+
+**From a release:** download `multi-level-web-filter-v*.zip` from [Releases](../../releases/latest) and unzip it.
+Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the unzipped folder.
+Works in Chrome, Edge, Brave and other Chromium browsers (version 120 or later).
+
+**From source:** clone the repository and load the `extension/` folder the same way.
+
+The toolbar popup shows what was blocked on the current tab at each level. It also offers **Trust this site**
+(turns filtering off for that site), **Block this site**, and a global on/off switch.
+
+## Evaluation
+
+Metrics: positive = bad item; **TP** = bad item blocked, **FP** = good item blocked, **FN** = bad item let
+through, **TN** = good item left alone. Precision = TP/(TP+FP), Recall = TP/(TP+FN), F1 = their harmonic mean.
+All browser tests use real Chromium with the real extension loaded (Playwright).
+
+<!-- RESULTS -->
+_Generated by `node tools/report.mjs` from the test reports in [docs/results/](docs/results/)._
+
+**Summary**
+
+* Offline ground truth, all three levels: **precision 1.000 · recall 1.000** (lowest level).
+* Public ad-blocker test sites combined: **precision 1.000 · recall 0.813 · F1 0.897**. Zero false positives on any site.
+* 30 popular websites: **0 wrongly blocked**, 94.5% of ad-server requests removed, visible ad iframes 5 → 0.
+* Live navigation to 40 popular adult sites vs 60 top sites: precision 1.000 · recall 1.000.
+* Explicit-text classifier on unseen sources: precision 1.000 · recall 0.974; 0 of 1727 encyclopedia paragraphs on sexual health / crime / the adult industry flagged.
+
+### 1. Offline ground-truth suite (all three levels)
+
+Real Chromium with the extension. Every hostname is mapped to a local HTTPS server, so real good and bad domain names are served with known labels: Tranco top sites and look-alike names (`adultswim.com`, `sussex.ac.uk`, `dickssportinggoods.com` …) vs. adult / malware / phishing hosts; ad / tracker requests; EasyList URL patterns vs. look-alike asset paths (`/img/shadow.png`, `/js/download-manager.js`); good pages about sensitive topics vs. explicit or self-declared adult pages; and a labelled article with ads, adult embeds and explicit comments mixed with real content.
+
+| Test | Precision | Recall | F1 | Accuracy | TP | FP | FN | TN | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| L1 websites (navigation) | 1.000 | 1.000 | 1.000 | – | 150 | 0 | 0 | 166 |  |
+| L1 ad/tracker hosts (requests) | 1.000 | 1.000 | 1.000 | – | 30 | 0 | 0 | 46 |  |
+| L2 bad URLs on good sites (requests) | 1.000 | 1.000 | 1.000 | – | 80 | 0 | 0 | 46 |  |
+| L2 webpages (content) | 1.000 | 1.000 | 1.000 | – | 10 | 0 | 0 | 12 |  |
+| L3 page elements | 1.000 | 1.000 | 1.000 | – | 17 | 0 | 0 | 29 |  |
+| Popups (script ad popup closed; normal tab and user-clicked link kept) | 1.000 | 1.000 | 1.000 | – | 1 | 0 | 0 | 2 |  |
+
+Sanity check, the same suite **without** the extension: recall 0.000 / 0.000 / 0.013 / 0.000 / 0.000. The suite only passes because of the extension.
+Settings: trusted site shows everything = true, global off switch lets everything through = true, user block list blocks = true.
+
+### 2. Public ad-blocker test sites
+
+Each site is loaded without and with the extension. Positives are the site's own labelled test items. Negatives are the site's own working parts (documents, scripts, styles, content images, "should not be affected" items). Items already blocked without the extension (ISP / DNS filtering on the test machine) are excluded.
+
+| Test | Precision | Recall | F1 | Accuracy | TP | FP | FN | TN | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| turtlecute | 1.000 | 0.851 | 0.919 | 0.860 | 97 | 0 | 17 | 7 | site's own counter: Total: 130 113 blocked 17 not blocked |
+| superadblocktest | 1.000 | 0.761 | 0.864 | 0.767 | 309 | 0 | 97 | 10 | 482 host probes. Recall by category: Ads 122/141, Analytics 49/57, Tracking & Fingerprinting 23/28, Error Trackers 14/14, Advanced / Risky Host Checks 4/4, Social Trackers 28/47, OEM Vendors 31/42, Consent Management 0/13, Affiliate Networks 17/23, A/B Testing 3/7, Email Tracking & Live Chat 6/13, Video Ads 12/17 |
+| adblock-tester | 1.000 | 1.000 | 1.000 | 1.000 | 15 | 0 | 0 | 10 | site score 90/100 |
+| canyoublockit/simple | 1.000 | 1.000 | 1.000 | 1.000 | 24 | 0 | 0 | 60 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| canyoublockit/extreme | 1.000 | 1.000 | 1.000 | 1.000 | 10 | 0 | 0 | 63 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| canyoublockit/web-banners | 1.000 | 1.000 | 1.000 | 1.000 | 20 | 0 | 0 | 57 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| canyoublockit/native-ads | 1.000 | 1.000 | 1.000 | 1.000 | 12 | 0 | 0 | 54 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| canyoublockit/pop-under-ads | 1.000 | 1.000 | 1.000 | 1.000 | 3 | 0 | 0 | 54 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| canyoublockit/push-notification-ads | 1.000 | 1.000 | 1.000 | 1.000 | 4 | 0 | 0 | 55 | requests P/R 1.000/1.000, elements P/R 1.000/1.000 |
+| blockads.fivefilters | 1.000 | 1.000 | 1.000 | 1.000 | 1 | 0 | 0 | 0 | ad blocker detected: without false, with true |
+| raymondhill/tiles1 | 1.000 | 1.000 | 1.000 | 1.000 | 2 | 0 | 0 | 4 |  |
+| raymondhill/popup | 1.000 | 0.800 | 0.889 | 0.800 | 4 | 0 | 1 | 0 | example.com placed on the user block list to stand in for the page's custom filter |
+| d3ward | – | – | – | – | – | – | – | – | unavailable: the project is archived and the test page no longer runs tests |
+| security-test-pages | 1.000 | 0.000 | 0.000 | 0.333 | 0 | 0 | 4 | 2 | Google Safe Browsing / AMTSO synthetic URLs (reputation-service tests, see below) |
+| **All ad/tracker test sites combined** | 1.000 | 0.813 | 0.897 | 0.884 | 501 | 0 | 115 | 374 | excludes the Safe Browsing / AMTSO row |
+
+### 3. Popular real websites (live)
+
+30 sites: news (BBC, Guardian, CNN, Fox, Daily Mail, Forbes, Times of India, NDTV, AP), recipes, weather, IMDb, Fandom, Speedtest, w3schools, GeeksforGeeks, Cricbuzz, ESPN, GitHub, Stack Overflow, Amazon, YouTube, Reddit, plus health and encyclopedia pages on sexual health and pornography (hard negatives). Each is loaded without and with the extension.
+
+| Measure | Result |
+|---|---|
+| Good pages wrongly blocked | **0 / 30** |
+| Content blocks (paragraphs, headings, list items) visible without the extension but hidden with it | **4 / 2417** |
+| Requests to ad servers (Peter Lowe's list, independent of the compiled lists) | 2282 → 126 (**94.5% removed**) |
+| Visible ad iframes | 5 → 0 |
+| Level 1 live navigation: 40 popular adult sites vs 60 top sites | P 1.000 · R 1.000 · F1 1.000 |
+
+Hidden content blocks, inspected by hand: https://www.theguardian.com/international (4): two sub-headlines (each counted as heading + list item) that the Guardian's **own** stylesheet collapses in some layouts (`span.dcr-1wrshbb`). On three reloads with the extension, no extension rule matched them; the Guardian's three EasyList rules matched only empty ad containers.
+
+### 4. Unlisted adult sites (live, page-level detection)
+
+Popular domains that a second adult list flags but that are **not** in the compiled block lists, so only the in-page signals can catch them. 11 of 40 loaded in both runs (others are ISP-blocked or bot-walled). Labels were assigned by reading each page title.
+
+| Domain | Page title | Label | Verdict |
+|---|---|---|---|
+| xiaohongshu.com | rednote (小红书) - global lifestyle hub | not adult | allowed |
+| comix.to | Comix - Read Comics online for free | not adult | allowed |
+| desitales2.com | Desi tales - Indian sex stories | adult | **blocked**: the page declares itself adult-only (adult ad-network verification tag |
+| indoav.com | Video Bokep Indonesia Viral Terbaru / Indo AV | adult | **blocked**: the page declares itself adult-only (meta rating="adult") |
+| darkero.com | DarkEro - Free Porn Videos and Leaks | adult | allowed |
+| xn--18-3qi3cza3b2a2dxc4b9a.com | หนัง18ฟรี หนังโป๊ หนังX คลิปหลุด คลิปโป๊ หี เย็ด XXX PORN เว | adult | **blocked**: adult listing page (adult title and 22% of link titles) |
+| mmcdn.com | mmcdn.com | not a page (excluded) | allowed |
+| kamareels2.com | Indian sex reels - 3sex.com - Kama Reels | adult | **blocked**: the page declares itself adult-only (adult ad-network verification tag |
+| nicovideo.jp | ニコニコ | not adult | allowed |
+| bfvideo.site | BF Video - Indian XXX Blue films - | adult | allowed |
+| cosmopolitan.com | Cosmopolitan.com - The Women's Magazine for Dating Advice, R | not adult | allowed |
+
+Precision 1.000 · Recall 0.667 · F1 0.800 (TP 4, FP 0, FN 2, TN 4). This is the fallback for sites missing from every list; listed sites are blocked at Level 1 before they load.
+
+Non-English adult pages that carry no machine-readable adult signal are still missed: the text model is English-only.
+
+### 5. Explicit-text classifier (paragraph level)
+
+Logistic regression on word uni/bi-grams, threshold 0.67 (chosen on validation for precision = 1.0). Test data is held out. Details in [ml/README.md](ml/README.md).
+
+| Test | Precision | Recall | F1 | Accuracy | TP | FP | FN | TN | Notes |
+|---|---|---|---|---|---|---|---|---|---|
+| in_domain_test (literotica vs wiki/news/imdb/hard-negatives) | 0.998 | 0.965 | 0.981 | – | 516 | 1 | 19 | 3923 |  |
+| out_of_domain (unseen explicit source vs held-out general fiction) | 1.000 | 0.974 | 0.987 | – | 343 | 0 | 9 | 1500 |  |
+
+Flagged per held-out source (a filter must not hide the hard negatives):
+
+| Source | Label | Flagged / total |
+|---|---|---|
+| agnews | safe | 0 / 795 |
+| fiction_heldout | safe | 0 / 1500 |
+| imdb | safe | 0 / 630 |
+| literotica | explicit | 516 / 535 |
+| literotica_plain | safe | 1 / 390 |
+| ood_erotic_stories | explicit | 343 / 352 |
+| wikipedia_hard | safe | 0 / 1727 |
+| wikipedia_random | safe | 0 / 382 |
+
+### Compiled rule sets
+
+13826 DNR rules (Level 1: 341 rules covering 383,933 domains; Level 2: 13485 URL rules), 13,645 generic + 7,585 site-specific element-hiding rule sets. Host sets: adultAds 422, ads 213,451, adult 66,463, malware 2,306, phishing 16,171, popup 2,529. Built 2026-12-01.
+
+<!-- /RESULTS -->
+
+### Known limits
+
+These are counted as misses in the tables above. Most are deliberate:
+
+* **Consent-management platforms** (OneTrust, Cookiebot, …) are not blocked, because sites need their consent dialogs.
+* **Hosts that serve both trackers and features**, such as `connect.facebook.net`, `graph.facebook.com` and
+  `snap.licdn.com`: only the tracking paths are blocked (e.g. `fbevents.js`). Logins, embeds and APIs keep
+  working. Test sites that probe the bare host count these as misses.
+* **Advertiser dashboards** (`ads.pinterest.com`, `ads.x.com`) are websites where marketers work, not ads.
+* **Link redirectors** (affiliate and e-mail click tracking) and **video delivery** (`redirector.googlevideo.com`) are
+  not blocked: blocking them breaks the link the user clicked, or video playback.
+* **OS / smart-TV telemetry** (Windows, FireTV, LG) never passes through a browser extension.
+* **Safe Browsing / AMTSO test URLs** test a reputation service. This extension uses public malware and phishing
+  host lists, so keep Chrome's built-in Safe Browsing switched on alongside it.
+* **Explicit-text detection is English-only.** Adult pages in other languages are caught by the block lists,
+  by machine-readable adult labels (RTA label, `rating` meta, `og:restrictions:age`), by adult-only ad
+  networks, or by adult-site vocabulary in titles and link lists. A non-English page with none of these
+  signals is missed.
+* **Platforms that refuse automated browsers** (Reddit, AO3) could not be tested live. Their NSFW labels are
+  handled from the page markup, but that path is verified only offline.
+
+## How it works
+
+```
+                   ┌──────────────── Level 1: website ────────────────┐
+ navigation ──────►│ DNR host rules (ads/trackers 3rd-party, adult,   │──► block page (blocked.html)
+ subresources ────►│ malware, phishing, user block list)              │──► request dropped
+                   └──────────────────────┬────────────────────────────┘
+                                          ▼
+                   ┌──────────────── Level 2: webpage / URL ──────────┐
+                   │ DNR URL-pattern rules (EasyList / EasyPrivacy)    │──► request dropped
+                   │ page signals → policy.js: adult labels, adult ad  │──► block page (location.replace)
+                   │ networks, share of explicit text, adult media,    │
+                   │ adult listing vocabulary                          │
+                   └──────────────────────┬────────────────────────────┘
+                                          ▼
+                   ┌──────────────── Level 3: element ────────────────┐
+                   │ EasyList element hiding (USER-origin CSS)         │──► hidden
+                   │ media served by bad hosts                         │──► hidden
+                   │ explicit paragraphs (local text model)            │──► blurred
+                   │ script popups to ad / bad hosts                   │──► tab closed
+                   └───────────────────────────────────────────────────┘
 ```
 
----
+* `extension/background.js`: service worker. Applies settings to DNR, injects element-hiding CSS per frame,
+  classifies hosts and text, runs the page policy (`lib/policy.js`), closes script popups.
+* `extension/content.js`: scans each frame for bad media and explicit text, and reports page signals (top frame).
+* `extension/popup_hook.js`: marks `window.open()` calls, so popups opened by page scripts can be told apart from
+  links the user clicks. A user-clicked link is never closed as a popup.
+* `extension/lib/textmodel.js`: the explicit-text classifier (logistic regression, ~550 KB JSON, scored in JS).
 
-## 📁 Repository Structure
+### Where the block lists come from
 
-```
-Advanced-Web-Filter/
-├── .gitignore              # Configured to ignore python venvs, caches, and binary .pkl models
-├── requirements.txt        # Pinned project dependencies
-├── README.md               # Extensive project documentation
-├── backend/
-│   ├── __init__.py         # Python package initialization
-│   └── local_ml_server.py  # Flask server serving classification endpoints
-├── ml/
-│   ├── models/             # Directory where trained ML models are saved (.pkl format)
-│   ├── train_page_model.py # Webpage intent model training script
-│   └── train_paragraph_model.py # Paragraph semantic model training script
-├── data/
-│   ├── page_sample_for_training.csv       # Training CSV for Level 2 classifier
-│   └── paragraph_sample_for_training.csv  # Training CSV for Level 3 classifier
-├── extension/
-│   ├── manifest.json       # Chrome extension settings (Manifest V3)
-│   ├── background.js       # Extension Service Worker (ML Request Broker)
-│   ├── content.js          # Main content script enforcing Level 1, 2, 3 checks
-│   ├── popup.html          # Option management popup (Tabbed UI)
-│   ├── popup.js            # Option management UI actions
-│   └── blocked.html        # Fallback static block page
-└── tests/
-    └── test_server.py      # Unit test suite verifying server endpoints
-```
+`node tools/build.mjs` compiles everything in `extension/rules/` and `extension/data/` from public lists
+(`node tools/fetch_lists.mjs` downloads them):
 
----
+* **EasyList, EasyPrivacy, uBlock Privacy**: network rules are converted to DNR with eyeo's `abp2dnr`.
+  Domain-only rules are merged into a few `requestDomains` rules, keeping the total far below Chrome's
+  30,000-rule guarantee. Element-hiding rules are parsed, and every selector is validated in Chromium.
+* **AdGuard DNS filter**: extra ad and telemetry hosts, applied to **third-party** requests only.
+* **Adult sites**: StevenBlack's adult lists, plus popular domains that are on a second independent list
+  (blocklistproject) **and** have an explicit domain name. Each signal alone produces false positives, so
+  neither is used alone.
+* **Malware and phishing**: URLhaus- and PhishTank-derived host lists (popular domains removed upstream).
+* `tools/extra_filters.txt`: a few unambiguous ad-markup selectors EasyList leaves to network blocking.
+* `tools/allowlist.txt`: hosts removed after **manual false-positive review**. `node tools/review_l1.mjs 10000`
+  lists every Tranco top-10k site that would be blocked, and each was checked. Examples: BunnyCDN, Yandex
+  search, a national newspaper, bot-protection and form-submission services.
 
-## 🛠️ Installation & Setup
-
-### 1. Backend & ML Environment Setup
-
-The backend requires **Python 3.10+**. Clone the repository and navigate to the project directory:
+## Build and test
 
 ```bash
-# 1. Create a local virtual environment
-python -m venv .venv
-
-# 2. Activate the virtual environment
-# On Windows (PowerShell):
-.venv\Scripts\Activate.ps1
-# On Linux/macOS:
-source .venv/bin/activate
-
-# 3. Install required packages
-pip install -r requirements.txt
+npm install && npx playwright install chromium
+npm run fetch-lists       # plus the Tranco list, see tools/fetch_lists.mjs
+npm run build             # compile rules and data into extension/
+npm test                  # unit/integrity tests + offline browser suite
+npm run test:testsites    # public ad-blocker test sites (internet)
+npm run test:live         # popular real websites, with vs. without the extension (internet)
+node tests/run_live_l2.mjs  # unlisted adult sites, page-level detection (internet)
+node tools/report.mjs     # regenerate the Evaluation section of this README
+node tools/package.mjs    # dist/multi-level-web-filter-v<version>.zip
 ```
 
-### 2. Model Training
+| Suite | What it checks |
+|---|---|
+| `tests/unit.mjs` | JS ↔ Python model parity, page policy, rule-set limits, a never-block list of essential services, no layout-wide selectors |
+| `tests/run_fixtures.mjs` | Offline: Chromium maps every hostname to a local HTTPS server, so real domain names are served with known ground truth at all three levels, plus popups and settings. `--baseline` runs it without the extension. |
+| `tests/run_testsites.mjs` | Turtlecute, Super Adblock Test, AdBlock Tester, Can You Block It (6 pages), FiveFilters BlockAds, Raymond Hill's uBlock tests, Safe Browsing / AMTSO pages |
+| `tests/run_live.mjs` | 30 popular real sites: no page blocked, no content hidden, ad requests and ad iframes before vs. after, live adult-site blocking |
+| `tests/run_live_l2.mjs` | Adult sites that are not on any compiled list (page-level fallback) |
 
-Before launching the server, you need to train and save the machine learning classification models. We use absolute path routing in training scripts so they can be run from the root:
+The explicit-text model and its data are described in [ml/README.md](ml/README.md). The Chrome Web Store
+submission kit (listing text, permission justifications, privacy answers) is in [store/](store/CHROME_WEB_STORE.md).
 
-```bash
-# Train the webpage intent classifier (Level 2)
-python ml/train_page_model.py
+## Repository layout
 
-# Train the paragraph semantic classifier (Level 3)
-python ml/train_paragraph_model.py
 ```
-This generates and outputs the trained pipeline binaries `page_model.pkl` and `paragraph_model.pkl` in the `ml/models/` folder.
-
-### 3. Run the ML API Server
-
-Run the Flask server locally:
-
-```bash
-python backend/local_ml_server.py
-```
-The server will start on `http://127.0.0.1:5000`. You can visit `http://127.0.0.1:5000/health` in your browser to verify that it is running and has successfully loaded both models.
-
-### 4. Install the Chrome Extension
-
-1.  Open Google Chrome and navigate to `chrome://extensions/`.
-2.  Enable **Developer mode** (toggle in the top-right corner).
-3.  Click **Load unpacked** in the top-left corner.
-4.  Select the `extension` folder inside this repository.
-5.  Click the extension icon in your toolbar, access options, verify the **ML Server Connection Status** is showing as **Online**, and begin browsing safely.
-
----
-
-## 🧪 Running Tests
-
-The test suite exercises the backend routes and confirms Flask handles input arguments (URLs, titles, and paragraphs) correctly:
-
-```bash
-# From the root directory, run:
-.venv\Scripts\python -m unittest tests/test_server.py
+extension/   the extension (load this folder)
+  lib/       textmodel.js · hosts.js · policy.js
+  rules/     l1_sites.json · l2_urls.json          (generated)
+  data/      hosts.json · cosmetic.json · text_model.json   (generated)
+tools/       list download, compiler, false-positive review, allowlist, report, packaging
+ml/          corpus builder and trainer for the explicit-text model
+tests/       unit, offline browser, test-site and live suites
+docs/results JSON reports behind every number in this README
+store/       Chrome Web Store submission kit
 ```
 
----
+## Third-party data
 
-## 🛠️ Tech Stack
-
-*   **Browser Extension**: JavaScript (Manifest V3), HTML5, Vanilla CSS3 (curated dark-mode and glassmorphic layouts).
-*   **Backend Server**: Python, Flask, Joblib (for fast model serialization).
-*   **Machine Learning**: Scikit-Learn (TF-IDF Vectorizers + Logistic Regression classifiers), Pandas, NumPy.
+The compiled files in `extension/rules/` and `extension/data/` are derived from public filter lists, which keep
+their own licenses: EasyList / EasyPrivacy (GPLv3 or CC BY-SA 3.0), uBlock filters (GPLv3), AdGuard DNS filter
+(GPLv3), StevenBlack hosts (MIT), malware-filter lists (CC0 / MIT), blocklistproject (Unlicense). The build
+tool `@eyeo/abp2dnr` is GPLv3 (build time only, not shipped).

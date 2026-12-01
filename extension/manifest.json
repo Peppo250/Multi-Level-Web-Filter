@@ -1,37 +1,38 @@
 {
   "manifest_version": 3,
-  "name": "Advanced Web Filter",
-  "version": "2.0",
-  "description": "Three-level web content filter with ML-based semantic blocking.",
-  "permissions": [
-    "storage",
-    "activeTab",
-    "scripting",
-    "declarativeNetRequest"
-  ],
-  "host_permissions": [
-    "<all_urls>"
-  ],
-  "background": {
-    "service_worker": "background.js"
-  },
+  "name": "Multi-Level Web Filter",
+  "version": "3.0.0",
+  "description": "Three-level web filter: blocks bad websites, bad pages on good websites, and bad elements (ads, trackers, explicit content) on good pages.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage", "declarativeNetRequest", "declarativeNetRequestFeedback", "scripting", "tabs", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
   "action": {
-    "default_popup": "popup.html"
+    "default_popup": "popup.html",
+    "default_title": "Multi-Level Web Filter",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
   },
   "content_scripts": [
     {
-      "matches": ["<all_urls>"],
+      "matches": ["http://*/*", "https://*/*"],
       "js": ["content.js"],
-      "run_at": "document_start"
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["popup_hook.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
     }
   ],
   "declarative_net_request": {
     "rule_resources": [
-      {
-        "id": "ruleset_adblock",
-        "enabled": true,
-        "path": "rules.json"
-      }
+      { "id": "l1_sites", "enabled": true, "path": "rules/l1_sites.json" },
+      { "id": "l2_urls", "enabled": true, "path": "rules/l2_urls.json" }
     ]
-  }
+  },
+  "web_accessible_resources": [{ "resources": ["blocked.html", "blocked.js", "blocked.css"], "matches": ["<all_urls>"] }]
 }

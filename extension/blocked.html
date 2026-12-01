@@ -1,51 +1,22 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Blocked | Advanced Web Filter</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1b 100%);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      margin: 0;
-    }
-    .card {
-      background: rgba(255, 255, 255, 0.03);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 40px;
-      border-radius: 16px;
-      text-align: center;
-      max-width: 500px;
-      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-    }
-    h1 {
-      color: #ef4444;
-      margin-top: 0;
-      font-size: 28px;
-      letter-spacing: 0.5px;
-    }
-    p {
-      color: #a0aec0;
-      line-height: 1.6;
-      font-size: 15px;
-    }
-    .logo {
-      font-size: 48px;
-      margin-bottom: 20px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blocked | Multi-Level Web Filter</title>
+  <link rel="stylesheet" href="blocked.css">
 </head>
 <body>
-  <div class="card">
-    <div class="logo">🛡️</div>
-    <h1>Access Blocked</h1>
-    <p>This content was blocked by Advanced Web Filter.</p>
-  </div>
+  <main class="card" id="card">
+    <div class="badge" id="level">Blocked</div>
+    <h1 id="headline">This page is blocked</h1>
+    <p id="reason"></p>
+    <p class="url" id="url"></p>
+    <div class="actions">
+      <button id="back" type="button">Go back</button>
+    </div>
+    <p class="hint">Think this is a mistake? Open the extension popup on the site you trust and choose <b>Trust this site</b>.</p>
+  </main>
+  <script src="blocked.js"></script>
 </body>
 </html>
